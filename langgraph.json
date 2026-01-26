@@ -1,0 +1,9 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "sayplan": "./src/graph.py:graph"
+    },
+    "env": ".env"
+}

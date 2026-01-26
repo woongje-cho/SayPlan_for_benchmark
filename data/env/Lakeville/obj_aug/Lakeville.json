@@ -1,0 +1,8439 @@
+{
+  "output": {
+    "building": {
+      "floor_area": null,
+      "function": null,
+      "gibson_split": null,
+      "id": null,
+      "name": "Lakeville",
+      "num_floors": null,
+      "num_objects": 387,
+      "num_rooms": 19,
+      "reference_point": null,
+      "size": null,
+      "volume": null
+    },
+    "room": {
+      "1": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 1,
+        "location": null,
+        "scene_category": "bathroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "2": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 2,
+        "location": null,
+        "scene_category": "bathroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "3": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 3,
+        "location": null,
+        "scene_category": "bathroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "4": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 4,
+        "location": null,
+        "scene_category": "bathroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "5": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 5,
+        "location": null,
+        "scene_category": "bedroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "6": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 6,
+        "location": null,
+        "scene_category": "bedroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "7": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 7,
+        "location": null,
+        "scene_category": "bedroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "8": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 8,
+        "location": null,
+        "scene_category": "bedroom",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "9": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 9,
+        "location": null,
+        "scene_category": "corridor",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "10": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 10,
+        "location": null,
+        "scene_category": "corridor",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "11": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 11,
+        "location": null,
+        "scene_category": "corridor",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "12": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 12,
+        "location": null,
+        "scene_category": "dining_room",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "13": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 13,
+        "location": null,
+        "scene_category": "dining_room",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "14": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 14,
+        "location": null,
+        "scene_category": "work_room",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "15": {
+        "floor_area": null,
+        "floor_number": "B",
+        "id": 15,
+        "location": null,
+        "scene_category": "home_office",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "16": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 16,
+        "location": null,
+        "scene_category": "kitchen",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "17": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 17,
+        "location": null,
+        "scene_category": "living_room",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "18": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 18,
+        "location": null,
+        "scene_category": "living_room",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      },
+      "19": {
+        "floor_area": null,
+        "floor_number": "A",
+        "id": 19,
+        "location": null,
+        "scene_category": "staircase",
+        "size": null,
+        "volume": null,
+        "parent_building": null
+      }
+    },
+    "object": {
+      "14": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "body wash",
+        "id": 14,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "5": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 5,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1,
+        "is_open": "false"
+      },
+      "7": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "comb",
+        "id": 7,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "4": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "drawer",
+        "id": 4,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1,
+        "is_open": "false"
+      },
+      "8": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "hair dryer",
+        "id": 8,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1,
+        "is_open": "false"
+      },
+      "3": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "mirror",
+        "id": 3,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "16": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "mouthwash",
+        "id": 16,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "6": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "razor",
+        "id": 6,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "13": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shampoo",
+        "id": 13,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "2": {
+        "action_affordance": [
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "sink",
+        "id": 2,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "12": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "soap",
+        "id": 12,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "9": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "tissue box",
+        "id": 9,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1,
+        "is_open": "false"
+      },
+      "1": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "toilet",
+        "id": 1,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "10": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothbrush",
+        "id": 10,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "11": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothpaste",
+        "id": 11,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "15": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "towel",
+        "id": 15,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 1
+      },
+      "18": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "bathtub",
+        "id": 18,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "35": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "body wash",
+        "id": 35,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "22": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 22,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2,
+        "is_open": "false"
+      },
+      "27": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "comb",
+        "id": 27,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "21": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "drawer",
+        "id": 21,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2,
+        "is_open": "false"
+      },
+      "26": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "hair dryer",
+        "id": 26,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2,
+        "is_open": "false"
+      },
+      "25": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "lotion",
+        "id": 25,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "23": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "mirror",
+        "id": 23,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "37": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "mouthwash",
+        "id": 37,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "34": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shampoo",
+        "id": 34,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "24": {
+        "action_affordance": [
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "sink",
+        "id": 24,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "33": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "soap",
+        "id": 33,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "30": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "tissue box",
+        "id": 30,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2,
+        "is_open": "false"
+      },
+      "17": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "toilet",
+        "id": 17,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "19": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toilet cleaner",
+        "id": 19,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "31": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothbrush",
+        "id": 31,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "32": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothpaste",
+        "id": 32,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "36": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "towel",
+        "id": 36,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "20": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "towel rack",
+        "id": 20,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "28": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 28,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "29": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 29,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 2
+      },
+      "41": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "bathtub",
+        "id": 41,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "53": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "body wash",
+        "id": 53,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "45": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dressing table",
+        "id": 45,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "55": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "mouthwash",
+        "id": 55,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "38": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "potted plant",
+        "id": 38,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "52": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shampoo",
+        "id": 52,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "43": {
+        "action_affordance": [
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "sink",
+        "id": 43,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "44": {
+        "action_affordance": [
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "sink",
+        "id": 44,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "51": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "soap",
+        "id": 51,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "47": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 47,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3,
+        "is_open": "false"
+      },
+      "48": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "tissue box",
+        "id": 48,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3,
+        "is_open": "false"
+      },
+      "49": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothbrush",
+        "id": 49,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "50": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "toothpaste",
+        "id": 50,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "54": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "towel",
+        "id": 54,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "42": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "towel rack",
+        "id": 42,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "39": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 39,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "40": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 40,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "46": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 46,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 3
+      },
+      "56": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "bed",
+        "id": 56,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "61": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 61,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "62": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 62,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "63": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 63,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "59": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 59,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "60": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 60,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "57": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 57,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "58": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 58,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "64": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 64,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "65": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 65,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "66": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 66,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 5
+      },
+      "67": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "bed",
+        "id": 67,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "68": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 68,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "81": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 81,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "82": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 82,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "83": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 83,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "84": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 84,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "79": {
+        "action_affordance": [
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "bookshelf",
+        "id": 79,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6,
+        "is_open": "false"
+      },
+      "69": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 69,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "77": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "computer",
+        "id": 77,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "73": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 73,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "74": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 74,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "76": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "desk",
+        "id": 76,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "71": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 71,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "80": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "flower vase",
+        "id": 80,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "78": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "keyboard",
+        "id": 78,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "75": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 75,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "85": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "playstation",
+        "id": 85,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "72": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 72,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "86": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "speaker",
+        "id": 86,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "70": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 70,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 6
+      },
+      "88": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "armchair",
+        "id": 88,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "87": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "bed",
+        "id": 87,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "106": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 106,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "107": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 107,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "89": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 89,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "91": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 91,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "92": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 92,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "93": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 93,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "94": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "flower vase",
+        "id": 94,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "104": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 104,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "105": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 105,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "102": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 102,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "103": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 103,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "108": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 108,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "109": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 109,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "95": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 95,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "96": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 96,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "97": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "small frame",
+        "id": 97,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "98": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "small frame",
+        "id": 98,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "99": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "small frame",
+        "id": 99,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "90": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 90,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "100": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 100,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "101": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 101,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 7
+      },
+      "110": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "bed",
+        "id": 110,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "111": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "couch",
+        "id": 111,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "118": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 118,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "119": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 119,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "116": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 116,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "117": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 117,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "113": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 113,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "114": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 114,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "115": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "nightstand",
+        "id": 115,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "120": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 120,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "121": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pillow",
+        "id": 121,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "123": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "pottery",
+        "id": 123,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "112": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 112,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "122": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 122,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 8
+      },
+      "124": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 124,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 9
+      },
+      "125": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 125,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 9
+      },
+      "126": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 126,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 10
+      },
+      "130": {
+        "action_affordance": [
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "wall light",
+        "id": 130,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 11
+      },
+      "131": {
+        "action_affordance": [
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "wall light",
+        "id": 131,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 11
+      },
+      "127": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 127,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 11
+      },
+      "128": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 128,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 11
+      },
+      "129": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 129,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 11
+      },
+      "135": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 135,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12,
+        "is_open": "false"
+      },
+      "136": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 136,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12,
+        "is_open": "false"
+      },
+      "137": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 137,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12,
+        "is_open": "false"
+      },
+      "133": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "bowl",
+        "id": 133,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "138": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 138,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "139": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 139,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "140": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 140,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "141": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 141,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "132": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dining table",
+        "id": 132,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "134": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 134,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "142": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 142,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "143": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 143,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "144": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 144,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "145": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 145,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 12
+      },
+      "146": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 146,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "147": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 147,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "148": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 148,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "149": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 149,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "150": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 150,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "151": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 151,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "152": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dining table",
+        "id": 152,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "153": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 153,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "154": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 154,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "155": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 155,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "156": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 156,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 13
+      },
+      "213": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "apron",
+        "id": 213,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "157": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 157,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "158": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 158,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "159": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 159,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "160": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 160,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "161": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 161,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "162": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 162,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "163": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 163,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "164": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 164,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "165": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 165,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "166": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 166,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "187": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 187,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "188": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 188,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "189": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 189,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "190": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 190,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "191": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 191,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "192": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 192,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "193": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 193,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "194": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 194,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "195": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 195,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "196": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 196,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "169": {
+        "action_affordance": [
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "bookshelf",
+        "id": 169,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "198": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "brush",
+        "id": 198,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "199": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "brush",
+        "id": 199,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "200": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "brush",
+        "id": 200,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "204": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "brush set",
+        "id": 204,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "170": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 170,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "207": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "canvas",
+        "id": 207,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "208": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "charcoal sticks",
+        "id": 208,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "171": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 171,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "172": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 172,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "173": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 173,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "168": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "easel",
+        "id": 168,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "209": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "eraser",
+        "id": 209,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "202": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "magazine",
+        "id": 202,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "212": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "masking tape",
+        "id": 212,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "197": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "paint",
+        "id": 197,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "203": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "painting",
+        "id": 203,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "205": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "palette",
+        "id": 205,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "210": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pencil set",
+        "id": 210,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "201": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "photo album",
+        "id": 201,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "211": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "ruler",
+        "id": 211,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "184": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 184,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "185": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 185,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "186": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sculpture",
+        "id": 186,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "206": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "sketchbook",
+        "id": 206,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14,
+        "is_open": "false"
+      },
+      "167": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "trash can",
+        "id": 167,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "174": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 174,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "175": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 175,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "176": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 176,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "177": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 177,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "178": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 178,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "179": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 179,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "180": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 180,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "181": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 181,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "182": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 182,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "183": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 183,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 14
+      },
+      "242": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "belt",
+        "id": 242,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "235": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "blazer",
+        "id": 235,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "221": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 221,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15,
+        "is_open": "false"
+      },
+      "222": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 222,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15,
+        "is_open": "false"
+      },
+      "223": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 223,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15,
+        "is_open": "false"
+      },
+      "214": {
+        "action_affordance": [
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "bookshelf",
+        "id": 214,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15,
+        "is_open": "false"
+      },
+      "216": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "chair",
+        "id": 216,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "234": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "coat",
+        "id": 234,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "227": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "computer",
+        "id": 227,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "215": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "desk",
+        "id": 215,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "237": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "dress",
+        "id": 237,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "218": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 218,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "243": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "gloves",
+        "id": 243,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "220": {
+        "action_affordance": [
+          "interact"
+        ],
+        "floor_area": null,
+        "class_": "hanger stand",
+        "id": 220,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "241": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "hat",
+        "id": 241,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "230": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "hoodie",
+        "id": 230,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "233": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "jacket",
+        "id": 233,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "232": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "jeans",
+        "id": 232,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "228": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "keyboard",
+        "id": 228,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "224": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "notebook",
+        "id": 224,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15,
+        "is_open": "false"
+      },
+      "225": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pen holder",
+        "id": 225,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "219": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "shelf",
+        "id": 219,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "229": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shirt",
+        "id": 229,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "239": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shorts",
+        "id": 239,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "238": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "skirt",
+        "id": 238,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "231": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "slacks",
+        "id": 231,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "240": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "socks",
+        "id": 240,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "226": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "stapler",
+        "id": 226,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "236": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sweater",
+        "id": 236,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "217": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 217,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 15
+      },
+      "290": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "apple",
+        "id": 290,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "276": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "artwork",
+        "id": 276,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "277": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "artwork",
+        "id": 277,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "278": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "artwork",
+        "id": 278,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "279": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "artwork",
+        "id": 279,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "292": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "banana",
+        "id": 292,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "301": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "beef",
+        "id": 301,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "295": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "blueberry",
+        "id": 295,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "271": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 271,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "272": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 272,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "273": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 273,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "274": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 274,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "275": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 275,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "253": {
+        "action_affordance": [
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "bookshelf",
+        "id": 253,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "254": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "bowl",
+        "id": 254,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "299": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "broccoli",
+        "id": 299,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "307": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "butter",
+        "id": 307,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "249": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 249,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "312": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "canned beans",
+        "id": 312,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "298": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "carrot",
+        "id": 298,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "306": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cheese",
+        "id": 306,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "300": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "chicken",
+        "id": 300,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "257": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "chopsticks",
+        "id": 257,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "258": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "chopsticks",
+        "id": 258,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "318": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "coffee",
+        "id": 318,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "255": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "coffee maker",
+        "id": 255,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "283": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "colander",
+        "id": 283,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "252": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "cupboard",
+        "id": 252,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "282": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cutting board",
+        "id": 282,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "256": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "dish organizer",
+        "id": 256,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "251": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "dishwasher",
+        "id": 251,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "250": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "drawer",
+        "id": 250,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "309": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "egg",
+        "id": 309,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "303": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "fish",
+        "id": 303,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "314": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "flour",
+        "id": 314,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "261": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "fork",
+        "id": 261,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "262": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "fork",
+        "id": 262,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "293": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "grape",
+        "id": 293,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "289": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "grater",
+        "id": 289,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "244": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "island table",
+        "id": 244,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "263": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "knife",
+        "id": 263,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "264": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "knife",
+        "id": 264,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "267": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "ladle",
+        "id": 267,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "268": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "ladle",
+        "id": 268,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "296": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "lettuce",
+        "id": 296,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "285": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "measuring cup",
+        "id": 285,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "305": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "milk",
+        "id": 305,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "284": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "mixing bowl",
+        "id": 284,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "313": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "olive oil",
+        "id": 313,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "291": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "orange",
+        "id": 291,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "245": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close",
+          "turn on",
+          "turn off",
+          "cook"
+        ],
+        "floor_area": null,
+        "class_": "oven",
+        "id": 245,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "281": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "pan",
+        "id": 281,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "311": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pasta",
+        "id": 311,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "288": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "peeler",
+        "id": 288,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "302": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "pork",
+        "id": 302,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "280": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "pot",
+        "id": 280,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "246": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "refrigerator",
+        "id": 246,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16,
+        "is_open": "false"
+      },
+      "310": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "rice",
+        "id": 310,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "287": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "rolling pin",
+        "id": 287,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "316": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "salt",
+        "id": 316,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "269": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "scissors",
+        "id": 269,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "270": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "scissors",
+        "id": 270,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "304": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "shrimp",
+        "id": 304,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "247": {
+        "action_affordance": [
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "sink",
+        "id": 247,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "259": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "spoon",
+        "id": 259,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "260": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "spoon",
+        "id": 260,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "294": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "strawberry",
+        "id": 294,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "315": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "sugar",
+        "id": 315,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "319": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "tea",
+        "id": 319,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "248": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "toaster",
+        "id": 248,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "297": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "tomato",
+        "id": 297,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "265": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "tongs",
+        "id": 265,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "266": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "tongs",
+        "id": 266,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "317": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "vinegar",
+        "id": 317,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "286": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "whisk",
+        "id": 286,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "308": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "yogurt",
+        "id": 308,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 16
+      },
+      "342": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 342,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "343": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 343,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "344": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 344,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "345": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 345,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "346": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "book",
+        "id": 346,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "322": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "cabinet",
+        "id": 322,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "320": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "couch",
+        "id": 320,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "324": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 324,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "325": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 325,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "326": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 326,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "327": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 327,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "340": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "floor lamp",
+        "id": 340,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "347": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "storage cabinet",
+        "id": 347,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "321": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "tv",
+        "id": 321,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "323": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 323,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "341": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "set on",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "wall cabinet",
+        "id": 341,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17,
+        "is_open": "false"
+      },
+      "328": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 328,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "329": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 329,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "330": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 330,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "331": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 331,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "332": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 332,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "333": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 333,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "334": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 334,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "335": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 335,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "336": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 336,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "337": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 337,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "338": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 338,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "339": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall frame",
+        "id": 339,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 17
+      },
+      "375": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "chest box",
+        "id": 375,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18,
+        "is_open": "false"
+      },
+      "364": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 364,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "365": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 365,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "366": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 366,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "367": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 367,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "368": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 368,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "369": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 369,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "370": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "cushion",
+        "id": 370,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "361": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "desk",
+        "id": 361,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "363": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dresser",
+        "id": 363,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "372": {
+        "action_affordance": [
+          "set on"
+        ],
+        "floor_area": null,
+        "class_": "dressing table",
+        "id": 372,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "353": {
+        "action_affordance": [
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "fireplace",
+        "id": 353,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "371": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "floor lamp",
+        "id": 371,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "362": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "jar",
+        "id": 362,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18,
+        "is_open": "false"
+      },
+      "373": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 373,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "374": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "turn on",
+          "turn off"
+        ],
+        "floor_area": null,
+        "class_": "lamp",
+        "id": 374,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "348": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "sofa",
+        "id": 348,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "349": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "sofa",
+        "id": 349,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "350": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "sofa",
+        "id": 350,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "351": {
+        "action_affordance": [
+          "pick up",
+          "carry",
+          "set on",
+          "sit on"
+        ],
+        "floor_area": null,
+        "class_": "sofa",
+        "id": 351,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "352": {
+        "action_affordance": [
+          "pick up",
+          "hold",
+          "put in",
+          "store"
+        ],
+        "floor_area": null,
+        "class_": "vase",
+        "id": 352,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "354": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 354,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "355": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 355,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "356": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 356,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "357": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 357,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "358": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 358,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "359": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 359,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "360": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 360,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 18
+      },
+      "382": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 382,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "383": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 383,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "384": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 384,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "385": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 385,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "386": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 386,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "387": {
+        "action_affordance": [
+          "pick up",
+          "hold"
+        ],
+        "floor_area": null,
+        "class_": "key",
+        "id": 387,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "381": {
+        "action_affordance": [
+          "put in",
+          "store",
+          "open",
+          "close"
+        ],
+        "floor_area": null,
+        "class_": "key box",
+        "id": 381,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19,
+        "is_open": "false"
+      },
+      "376": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 376,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "377": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 377,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "378": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 378,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "379": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 379,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      },
+      "380": {
+        "action_affordance": [
+          "pick up",
+          "carry"
+        ],
+        "floor_area": null,
+        "class_": "wall painting",
+        "id": 380,
+        "location": null,
+        "material": [
+          null,
+          null
+        ],
+        "size": null,
+        "surface_coverage": null,
+        "tactile_texture": null,
+        "visual_texture": null,
+        "volume": null,
+        "parent_room": 19
+      }
+    },
+    "connections": {
+      "conn_1": {
+        "type": "Opening",
+        "connected_rooms": [
+          12,
+          16
+        ]
+      },
+      "conn_2": {
+        "type": "Opening",
+        "connected_rooms": [
+          12,
+          17
+        ]
+      },
+      "conn_3": {
+        "type": "Opening",
+        "connected_rooms": [
+          16,
+          17
+        ]
+      },
+      "conn_4": {
+        "type": "Opening",
+        "connected_rooms": [
+          13,
+          18
+        ]
+      },
+      "conn_5": {
+        "type": "Opening",
+        "connected_rooms": [
+          10,
+          18
+        ]
+      },
+      "conn_6": {
+        "type": "Opening",
+        "connected_rooms": [
+          9,
+          18
+        ]
+      },
+      "conn_7": {
+        "type": "Door",
+        "connected_rooms": [
+          12,
+          13
+        ],
+        "is_open": "false"
+      },
+      "conn_8": {
+        "type": "Door",
+        "connected_rooms": [
+          10,
+          12
+        ],
+        "is_open": "true"
+      },
+      "conn_9": {
+        "type": "Door",
+        "connected_rooms": [
+          14,
+          18
+        ],
+        "is_open": "false"
+      },
+      "conn_10": {
+        "type": "Door",
+        "connected_rooms": [
+          5,
+          9
+        ],
+        "is_open": "true"
+      },
+      "conn_11": {
+        "type": "Door",
+        "connected_rooms": [
+          1,
+          9
+        ],
+        "is_open": "true"
+      },
+      "conn_12": {
+        "type": "Door",
+        "connected_rooms": [
+          6,
+          9
+        ],
+        "is_open": "false"
+      },
+      "conn_13": {
+        "type": "Door",
+        "connected_rooms": [
+          2,
+          6
+        ],
+        "is_open": "true"
+      },
+      "conn_14": {
+        "type": "Door",
+        "connected_rooms": [
+          8,
+          11
+        ],
+        "is_open": "false"
+      },
+      "conn_15": {
+        "type": "Door",
+        "connected_rooms": [
+          7,
+          11
+        ],
+        "is_open": "false"
+      },
+      "conn_16": {
+        "type": "Door",
+        "connected_rooms": [
+          4,
+          8
+        ],
+        "is_open": "false"
+      },
+      "conn_17": {
+        "type": "Door",
+        "connected_rooms": [
+          7,
+          15
+        ],
+        "is_open": "false"
+      },
+      "conn_18": {
+        "type": "Door",
+        "connected_rooms": [
+          3,
+          7
+        ],
+        "is_open": "false"
+      },
+      "conn_19": {
+        "type": "Stairs",
+        "connected_rooms": [
+          10,
+          19
+        ]
+      },
+      "conn_20": {
+        "type": "Stairs",
+        "connected_rooms": [
+          11,
+          19
+        ]
+      }
+    }
+  }
+}

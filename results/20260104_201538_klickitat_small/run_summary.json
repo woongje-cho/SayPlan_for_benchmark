@@ -1,0 +1,27 @@
+{
+  "timestamp": "20260104_201538",
+  "arguments": {
+    "scene": "klickitat",
+    "size": "small",
+    "goal": "Find a bowl and put it in the sink.",
+    "recursion_limit": 50
+  },
+  "execution_stats": {
+    "search_attempts": 9,
+    "plan_attempts": 1,
+    "error": null
+  },
+  "final_plan": [
+    "(move robot1 corridor_12 opening_3)",
+    "(move robot1 opening_3 dining_room_17)",
+    "(access robot1 bowl_4 dining_room_17)",
+    "(pick-one-hand robot1 left_hand bowl_4)",
+    "(move robot1 dining_room_17 opening_3)",
+    "(move robot1 opening_3 corridor_12)",
+    "(move robot1 corridor_12 opening_4)",
+    "(move robot1 opening_4 kitchen_20)",
+    "(access robot1 sink_73 kitchen_20)",
+    "(place-in-one-hand robot1 left_hand bowl_4 sink_73)",
+    "(done)"
+  ]
+}

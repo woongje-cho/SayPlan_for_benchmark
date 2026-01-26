@@ -1,0 +1,2500 @@
+@prefix : <http://example.org/OntoPlan#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://example.org/OntoPlan#> .
+
+<http://example.org/OntoPlan> rdf:type owl:Ontology .
+
+:bathtub_5 rdf:type :Artifact ;
+    :category "bathtub" ;
+    :description "A bathtub, in bathroom_1" ;
+    :isOnFloorOf :bathroom_1 ;
+    :affords :Containment .
+
+:body_wash_247 rdf:type :Artifact ;
+    :category "body wash" ;
+    :description "A body wash, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:dental_floss_246 rdf:type :Artifact ;
+    :category "dental floss" ;
+    :description "A dental floss, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:hair_brush_253 rdf:type :Artifact ;
+    :category "hair brush" ;
+    :description "A hair brush, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:hand_soap_251 rdf:type :Artifact ;
+    :category "hand soap" ;
+    :description "A hand soap, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:lotion_245 rdf:type :Artifact ;
+    :category "lotion" ;
+    :description "A lotion, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:mirror_2 rdf:type :Artifact ;
+    :category "mirror" ;
+    :description "A mirror, in bathroom_1" ;
+    :isOnFloorOf :bathroom_1 .
+
+:mouthwash_250 rdf:type :Artifact ;
+    :category "mouthwash" ;
+    :description "A mouthwash, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:shampoo_252 rdf:type :Artifact ;
+    :category "shampoo" ;
+    :description "A shampoo, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:shower_cap_248 rdf:type :Artifact ;
+    :category "shower cap" ;
+    :description "A shower cap, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:sink_3 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_1" ;
+    :isOnFloorOf :bathroom_1 ;
+    :affords :Containment .
+
+:storage_cabinet_4 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in bathroom_1" ;
+    :isOnFloorOf :bathroom_1 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:toilet_1 rdf:type :Artifact ;
+    :category "toilet" ;
+    :description "A toilet, in bathroom_1" ;
+    :isOnFloorOf :bathroom_1 .
+
+:toilet_paper_254 rdf:type :Artifact ;
+    :category "toilet paper" ;
+    :description "A toilet paper, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:toothpaste_249 rdf:type :Artifact ;
+    :category "toothpaste" ;
+    :description "A toothpaste, in bathroom_1" ;
+    :isInsideOf :storage_cabinet_4 ;
+    :affords :Unimanual .
+
+:bath_mat_262 rdf:type :Artifact ;
+    :category "bath mat" ;
+    :description "A bath mat, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:body_wash_261 rdf:type :Artifact ;
+    :category "body wash" ;
+    :description "A body wash, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:cotton_swab_264 rdf:type :Artifact ;
+    :category "cotton swab" ;
+    :description "A cotton swab, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:dental_floss_258 rdf:type :Artifact ;
+    :category "dental floss" ;
+    :description "A dental floss, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:face_towel_263 rdf:type :Artifact ;
+    :category "face towel" ;
+    :description "A face towel, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:flower_vase_11 rdf:type :Artifact ;
+    :category "flower vase" ;
+    :description "A flower vase, in bathroom_2" ;
+    :isOntopOf :nightstand_8 ;
+    :affords :Unimanual .
+
+:hand_soap_259 rdf:type :Artifact ;
+    :category "hand soap" ;
+    :description "A hand soap, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:lotion_265 rdf:type :Artifact ;
+    :category "lotion" ;
+    :description "A lotion, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:nightstand_8 rdf:type :Artifact ;
+    :category "nightstand" ;
+    :description "A nightstand, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 ;
+    :affords :Support .
+
+:nightstand_9 rdf:type :Artifact ;
+    :category "nightstand" ;
+    :description "A nightstand, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 ;
+    :affords :Support .
+
+:sink_10 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 ;
+    :affords :Containment .
+
+:storage_cabinet_255 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:tissue_260 rdf:type :Artifact ;
+    :category "tissue" ;
+    :description "A tissue, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:toilet_6 rdf:type :Artifact ;
+    :category "toilet" ;
+    :description "A toilet, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 .
+
+:toothbrush_257 rdf:type :Artifact ;
+    :category "toothbrush" ;
+    :description "A toothbrush, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:toothpaste_256 rdf:type :Artifact ;
+    :category "toothpaste" ;
+    :description "A toothpaste, in bathroom_2" ;
+    :isInsideOf :storage_cabinet_255 ;
+    :affords :Unimanual .
+
+:towel_12 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_2" ;
+    :isOntopOf :nightstand_8 ;
+    :affords :Unimanual .
+
+:towel_13 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_2" ;
+    :isOntopOf :nightstand_9 ;
+    :affords :Unimanual .
+
+:towel_14 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_2" ;
+    :isOntopOf :nightstand_8 ;
+    :affords :Unimanual .
+
+:wall_painting_7 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in bathroom_2" ;
+    :isOnFloorOf :bathroom_2 ;
+    :affords :Bimanual .
+
+:basket_21 rdf:type :Artifact ;
+    :category "basket" ;
+    :description "A basket, in bathroom_3" ;
+    :isOntopOf :sink_15 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean .
+
+:basket_22 rdf:type :Artifact ;
+    :category "basket" ;
+    :description "A basket, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean .
+
+:bathtub_17 rdf:type :Artifact ;
+    :category "bathtub" ;
+    :description "A bathtub, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment .
+
+:body_wash_266 rdf:type :Artifact ;
+    :category "body wash" ;
+    :description "A body wash, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:cotton_swab_273 rdf:type :Artifact ;
+    :category "cotton swab" ;
+    :description "A cotton swab, in bathroom_3" ;
+    :isInsideOf :drawer_18 ;
+    :affords :Unimanual .
+
+:drawer_18 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:energy_drink_383 rdf:type :Artifact ;
+    :category "energy_drink" ;
+    :description "A energy_drink, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:flower_vase_20 rdf:type :Artifact ;
+    :category "flower vase" ;
+    :description "A flower vase, in bathroom_3" ;
+    :isOntopOf :sink_15 ;
+    :affords :Unimanual .
+
+:hand_soap_269 rdf:type :Artifact ;
+    :category "hand soap" ;
+    :description "A hand soap, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:iced_tea_384 rdf:type :Artifact ;
+    :category "iced_tea" ;
+    :description "A iced_tea, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:juice_381 rdf:type :Artifact ;
+    :category "juice" ;
+    :description "A juice, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:nail_clipper_272 rdf:type :Artifact ;
+    :category "nail clipper" ;
+    :description "A nail clipper, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:razor_271 rdf:type :Artifact ;
+    :category "razor" ;
+    :description "A razor, in bathroom_3" ;
+    :isInsideOf :drawer_18 ;
+    :affords :Unimanual .
+
+:refrigerator_19 rdf:type :Artifact ;
+    :category "refrigerator" ;
+    :description "A refrigerator, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:shampoo_270 rdf:type :Artifact ;
+    :category "shampoo" ;
+    :description "A shampoo, in bathroom_3" ;
+    :isInsideOf :drawer_18 ;
+    :affords :Unimanual .
+
+:shower_cap_267 rdf:type :Artifact ;
+    :category "shower cap" ;
+    :description "A shower cap, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:sink_15 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment .
+
+:sink_16 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_3" ;
+    :isOnFloorOf :bathroom_3 ;
+    :affords :Containment .
+
+:soap_274 rdf:type :Artifact ;
+    :category "soap" ;
+    :description "A soap, in bathroom_3" ;
+    :isInsideOf :drawer_18 ;
+    :affords :Unimanual .
+
+:soda_382 rdf:type :Artifact ;
+    :category "soda" ;
+    :description "A soda, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:sports_drink_385 rdf:type :Artifact ;
+    :category "sports_drink" ;
+    :description "A sports_drink, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:tissue_275 rdf:type :Artifact ;
+    :category "tissue" ;
+    :description "A tissue, in bathroom_3" ;
+    :isInsideOf :basket_21 ;
+    :affords :Unimanual .
+
+:toothbrush_268 rdf:type :Artifact ;
+    :category "toothbrush" ;
+    :description "A toothbrush, in bathroom_3" ;
+    :isInsideOf :basket_21 ;
+    :affords :Unimanual .
+
+:towel_23 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:towel_24 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:towel_25 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_3" ;
+    :isInsideOf :basket_22 ;
+    :affords :Unimanual .
+
+:water_bottle_380 rdf:type :Artifact ;
+    :category "water_bottle" ;
+    :description "A water_bottle, in bathroom_3" ;
+    :isInsideOf :refrigerator_19 ;
+    :affords :Unimanual .
+
+:bath_mat_280 rdf:type :Artifact ;
+    :category "bath mat" ;
+    :description "A bath mat, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:bathtub_27 rdf:type :Artifact ;
+    :category "bathtub" ;
+    :description "A bathtub, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Containment .
+
+:body_wash_285 rdf:type :Artifact ;
+    :category "body wash" ;
+    :description "A body wash, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:cotton_swab_281 rdf:type :Artifact ;
+    :category "cotton swab" ;
+    :description "A cotton swab, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:drawer_31 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:face_towel_284 rdf:type :Artifact ;
+    :category "face towel" ;
+    :description "A face towel, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:flower_vase_39 rdf:type :Artifact ;
+    :category "flower vase" ;
+    :description "A flower vase, in bathroom_4" ;
+    :isOntopOf :sink_30 ;
+    :affords :Unimanual .
+
+:hair_dryer_40 rdf:type :Artifact ;
+    :category "hair dryer" ;
+    :description "A hair dryer, in bathroom_4" ;
+    :isOntopOf :sink_30 ;
+    :affords :Unimanual .
+
+:hand_soap_279 rdf:type :Artifact ;
+    :category "hand soap" ;
+    :description "A hand soap, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:mirror_33 rdf:type :Artifact ;
+    :category "mirror" ;
+    :description "A mirror, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 .
+
+:mouthwash_277 rdf:type :Artifact ;
+    :category "mouthwash" ;
+    :description "A mouthwash, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:razor_276 rdf:type :Artifact ;
+    :category "razor" ;
+    :description "A razor, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:shower_cap_283 rdf:type :Artifact ;
+    :category "shower cap" ;
+    :description "A shower cap, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:sink_30 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Containment .
+
+:toilet_26 rdf:type :Artifact ;
+    :category "toilet" ;
+    :description "A toilet, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 .
+
+:toothbrush_282 rdf:type :Artifact ;
+    :category "toothbrush" ;
+    :description "A toothbrush, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:toothpaste_278 rdf:type :Artifact ;
+    :category "toothpaste" ;
+    :description "A toothpaste, in bathroom_4" ;
+    :isInsideOf :drawer_31 ;
+    :affords :Unimanual .
+
+:towel_34 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_4" ;
+    :isOntopOf :towel_rack_32 ;
+    :affords :Unimanual .
+
+:towel_35 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_4" ;
+    :isOntopOf :towel_rack_32 ;
+    :affords :Unimanual .
+
+:towel_36 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_4" ;
+    :isOntopOf :towel_rack_32 ;
+    :affords :Unimanual .
+
+:towel_37 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_4" ;
+    :isOntopOf :towel_rack_32 ;
+    :affords :Unimanual .
+
+:towel_38 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_4" ;
+    :isOntopOf :towel_rack_32 ;
+    :affords :Unimanual .
+
+:towel_rack_32 rdf:type :Artifact ;
+    :category "towel rack" ;
+    :description "A towel rack, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Support .
+
+:wall_painting_28 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Bimanual .
+
+:wall_painting_29 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in bathroom_4" ;
+    :isOnFloorOf :bathroom_4 ;
+    :affords :Bimanual .
+
+:bathtub_41 rdf:type :Artifact ;
+    :category "bathtub" ;
+    :description "A bathtub, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 ;
+    :affords :Containment .
+
+:mirror_45 rdf:type :Artifact ;
+    :category "mirror" ;
+    :description "A mirror, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 .
+
+:sink_44 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 ;
+    :affords :Containment .
+
+:toilet_42 rdf:type :Artifact ;
+    :category "toilet" ;
+    :description "A toilet, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 .
+
+:towel_47 rdf:type :Artifact ;
+    :category "towel" ;
+    :description "A towel, in bathroom_5" ;
+    :isOntopOf :towel_rack_46 ;
+    :affords :Unimanual .
+
+:towel_rack_46 rdf:type :Artifact ;
+    :category "towel rack" ;
+    :description "A towel rack, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 ;
+    :affords :Support .
+
+:wall_painting_43 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in bathroom_5" ;
+    :isOnFloorOf :bathroom_5 ;
+    :affords :Bimanual .
+
+:armchair_48 rdf:type :Artifact ;
+    :category "armchair" ;
+    :description "A armchair, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:armchair_49 rdf:type :Artifact ;
+    :category "armchair" ;
+    :description "A armchair, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:bed_53 rdf:type :Artifact ;
+    :category "bed" ;
+    :description "A bed, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Bimanual .
+
+:book_70 rdf:type :Artifact ;
+    :category "book" ;
+    :description "A book, in bedroom_7" ;
+    :isOntopOf :tray_69 ;
+    :affords :Unimanual .
+
+:bookshelf_51 rdf:type :Artifact ;
+    :category "bookshelf" ;
+    :description "A bookshelf, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Containment ;
+    :affords :Support .
+
+:bookshelf_52 rdf:type :Artifact ;
+    :category "bookshelf" ;
+    :description "A bookshelf, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Containment ;
+    :affords :Support .
+
+:cushion_58 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :armchair_48 ;
+    :affords :Unimanual .
+
+:cushion_59 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :armchair_49 ;
+    :affords :Unimanual .
+
+:cushion_60 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :armchair_48 ;
+    :affords :Unimanual .
+
+:cushion_61 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :armchair_49 ;
+    :affords :Unimanual .
+
+:cushion_62 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:cushion_63 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:cushion_64 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:cushion_65 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:fireplace_50 rdf:type :Artifact ;
+    :category "fireplace" ;
+    :description "A fireplace, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Unimanual .
+
+:mug_71 rdf:type :Artifact ;
+    :category "mug" ;
+    :description "A mug, in bedroom_7" ;
+    :isOntopOf :tray_69 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:pillow_66 rdf:type :Artifact ;
+    :category "pillow" ;
+    :description "A pillow, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:pillow_67 rdf:type :Artifact ;
+    :category "pillow" ;
+    :description "A pillow, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:pottery_55 rdf:type :Artifact ;
+    :category "pottery" ;
+    :description "A pottery, in bedroom_7" ;
+    :isOntopOf :bookshelf_51 ;
+    :affords :Unimanual .
+
+:pottery_56 rdf:type :Artifact ;
+    :category "pottery" ;
+    :description "A pottery, in bedroom_7" ;
+    :isOntopOf :bookshelf_52 ;
+    :affords :Unimanual .
+
+:sculpture_57 rdf:type :Artifact ;
+    :category "sculpture" ;
+    :description "A sculpture, in bedroom_7" ;
+    :isOntopOf :fireplace_50 ;
+    :affords :Unimanual .
+
+:tray_68 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in bedroom_7" ;
+    :isOntopOf :bed_53 ;
+    :affords :Unimanual .
+
+:tray_69 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Unimanual .
+
+:wall_painting_54 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in bedroom_7" ;
+    :isOnFloorOf :bedroom_7 ;
+    :affords :Bimanual .
+
+:bed_73 rdf:type :Artifact ;
+    :category "bed" ;
+    :description "A bed, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Bimanual .
+
+:cushion_78 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:cushion_79 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:cushion_80 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:drawer_76 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:kettle_89 rdf:type :Artifact ;
+    :category "kettle" ;
+    :description "A kettle, in bedroom_9" ;
+    :isOntopOf :tray_88 ;
+    :affords :Unimanual .
+
+:lamp_83 rdf:type :Artifact ;
+    :category "lamp" ;
+    :description "A lamp, in bedroom_9" ;
+    :isOntopOf :nightstand_74 ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:lamp_84 rdf:type :Artifact ;
+    :category "lamp" ;
+    :description "A lamp, in bedroom_9" ;
+    :isOntopOf :nightstand_75 ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:lamp_85 rdf:type :Artifact ;
+    :category "lamp" ;
+    :description "A lamp, in bedroom_9" ;
+    :isOntopOf :drawer_76 ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:nightstand_74 rdf:type :Artifact ;
+    :category "nightstand" ;
+    :description "A nightstand, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Support .
+
+:nightstand_75 rdf:type :Artifact ;
+    :category "nightstand" ;
+    :description "A nightstand, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Support .
+
+:picture_frame_77 rdf:type :Artifact ;
+    :category "picture frame" ;
+    :description "A picture frame, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Unimanual .
+
+:pillow_81 rdf:type :Artifact ;
+    :category "pillow" ;
+    :description "A pillow, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:pillow_82 rdf:type :Artifact ;
+    :category "pillow" ;
+    :description "A pillow, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:tea_cup_90 rdf:type :Artifact ;
+    :category "tea cup" ;
+    :description "A tea cup, in bedroom_9" ;
+    :isOntopOf :tray_88 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:tray_87 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in bedroom_9" ;
+    :isOntopOf :bed_73 ;
+    :affords :Unimanual .
+
+:tray_88 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in bedroom_9" ;
+    :isOnFloorOf :bedroom_9 ;
+    :affords :Unimanual .
+
+:turntable_86 rdf:type :Artifact ;
+    :category "turntable" ;
+    :description "A turntable, in bedroom_9" ;
+    :isOntopOf :drawer_76 ;
+    :affords :Support ;
+    :affords :Switchable ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:belt_302 rdf:type :Artifact ;
+    :category "belt" ;
+    :description "A belt, in closet_10" ;
+    :isInsideOf :wall_cabinet_92 ;
+    :affords :Unimanual .
+
+:blouse_288 rdf:type :Artifact ;
+    :category "blouse" ;
+    :description "A blouse, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:bra_300 rdf:type :Artifact ;
+    :category "bra" ;
+    :description "A bra, in closet_10" ;
+    :isInsideOf :storage_cabinet_93 ;
+    :affords :Unimanual .
+
+:coat_290 rdf:type :Artifact ;
+    :category "coat" ;
+    :description "A coat, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:dress_291 rdf:type :Artifact ;
+    :category "dress" ;
+    :description "A dress, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:dresser_94 rdf:type :Artifact ;
+    :category "dresser" ;
+    :description "A dresser, in closet_10" ;
+    :isOnFloorOf :closet_10 ;
+    :affords :Support .
+
+:hanger_91 rdf:type :Artifact ;
+    :category "hanger" ;
+    :description "A hanger, in closet_10" ;
+    :isOnFloorOf :closet_10 .
+
+:hat_303 rdf:type :Artifact ;
+    :category "hat" ;
+    :description "A hat, in closet_10" ;
+    :isInsideOf :wall_cabinet_92 ;
+    :affords :Unimanual .
+
+:jacket_289 rdf:type :Artifact ;
+    :category "jacket" ;
+    :description "A jacket, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:jeans_294 rdf:type :Artifact ;
+    :category "jeans" ;
+    :description "A jeans, in closet_10" ;
+    :isInsideOf :dresser_94 ;
+    :affords :Unimanual .
+
+:pajamas_301 rdf:type :Artifact ;
+    :category "pajamas" ;
+    :description "A pajamas, in closet_10" ;
+    :isInsideOf :storage_cabinet_93 ;
+    :affords :Unimanual .
+
+:pants_293 rdf:type :Artifact ;
+    :category "pants" ;
+    :description "A pants, in closet_10" ;
+    :isInsideOf :dresser_94 ;
+    :affords :Unimanual .
+
+:scarf_304 rdf:type :Artifact ;
+    :category "scarf" ;
+    :description "A scarf, in closet_10" ;
+    :isInsideOf :wall_cabinet_92 ;
+    :affords :Unimanual .
+
+:shirt_287 rdf:type :Artifact ;
+    :category "shirt" ;
+    :description "A shirt, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:shorts_295 rdf:type :Artifact ;
+    :category "shorts" ;
+    :description "A shorts, in closet_10" ;
+    :isInsideOf :dresser_94 ;
+    :affords :Unimanual .
+
+:skirt_296 rdf:type :Artifact ;
+    :category "skirt" ;
+    :description "A skirt, in closet_10" ;
+    :isInsideOf :dresser_94 ;
+    :affords :Unimanual .
+
+:socks_298 rdf:type :Artifact ;
+    :category "socks" ;
+    :description "A socks, in closet_10" ;
+    :isInsideOf :storage_cabinet_93 ;
+    :affords :Unimanual .
+
+:storage_cabinet_93 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in closet_10" ;
+    :isOnFloorOf :closet_10 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:suit_292 rdf:type :Artifact ;
+    :category "suit" ;
+    :description "A suit, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:sweater_297 rdf:type :Artifact ;
+    :category "sweater" ;
+    :description "A sweater, in closet_10" ;
+    :isInsideOf :dresser_94 ;
+    :affords :Unimanual .
+
+:t-shirt_286 rdf:type :Artifact ;
+    :category "t-shirt" ;
+    :description "A t-shirt, in closet_10" ;
+    :isOntopOf :hanger_91 ;
+    :affords :Unimanual .
+
+:tie_305 rdf:type :Artifact ;
+    :category "tie" ;
+    :description "A tie, in closet_10" ;
+    :isInsideOf :wall_cabinet_92 ;
+    :affords :Unimanual .
+
+:underwear_299 rdf:type :Artifact ;
+    :category "underwear" ;
+    :description "A underwear, in closet_10" ;
+    :isInsideOf :storage_cabinet_93 ;
+    :affords :Unimanual .
+
+:wall_cabinet_92 rdf:type :Artifact ;
+    :category "wall cabinet" ;
+    :description "A wall cabinet, in closet_10" ;
+    :isOnFloorOf :closet_10 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:comb_314 rdf:type :Artifact ;
+    :category "comb" ;
+    :description "A comb, in closet_11" ;
+    :isInsideOf :drawer_97 ;
+    :affords :Unimanual .
+
+:drawer_97 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in closet_11" ;
+    :isOnFloorOf :closet_11 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:dressing_table_95 rdf:type :Artifact ;
+    :category "dressing table" ;
+    :description "A dressing table, in closet_11" ;
+    :isOnFloorOf :closet_11 ;
+    :affords :Support .
+
+:dressing_table_96 rdf:type :Artifact ;
+    :category "dressing table" ;
+    :description "A dressing table, in closet_11" ;
+    :isOnFloorOf :closet_11 ;
+    :affords :Support .
+
+:eyeshadow_310 rdf:type :Artifact ;
+    :category "eyeshadow" ;
+    :description "A eyeshadow, in closet_11" ;
+    :isOntopOf :dressing_table_95 ;
+    :affords :Unimanual .
+
+:foundation_308 rdf:type :Artifact ;
+    :category "foundation" ;
+    :description "A foundation, in closet_11" ;
+    :isOntopOf :dressing_table_95 ;
+    :affords :Unimanual .
+
+:hair_clip_313 rdf:type :Artifact ;
+    :category "hair_clip" ;
+    :description "A hair_clip, in closet_11" ;
+    :isInsideOf :drawer_97 ;
+    :affords :Unimanual .
+
+:jewelry_box_312 rdf:type :Artifact ;
+    :category "jewelry_box" ;
+    :description "A jewelry_box, in closet_11" ;
+    :isOntopOf :dressing_table_95 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean .
+
+:lipstick_307 rdf:type :Artifact ;
+    :category "lipstick" ;
+    :description "A lipstick, in closet_11" ;
+    :isOntopOf :dressing_table_96 ;
+    :affords :Unimanual .
+
+:makeup_brush_306 rdf:type :Artifact ;
+    :category "makeup_brush" ;
+    :description "A makeup_brush, in closet_11" ;
+    :isOntopOf :dressing_table_95 ;
+    :affords :Unimanual .
+
+:mascara_309 rdf:type :Artifact ;
+    :category "mascara" ;
+    :description "A mascara, in closet_11" ;
+    :isOntopOf :dressing_table_96 ;
+    :affords :Unimanual .
+
+:mirror_98 rdf:type :Artifact ;
+    :category "mirror" ;
+    :description "A mirror, in closet_11" ;
+    :isOnFloorOf :closet_11 .
+
+:mirror_compact_315 rdf:type :Artifact ;
+    :category "mirror_compact" ;
+    :description "A mirror_compact, in closet_11" ;
+    :isInsideOf :drawer_97 ;
+    :affords :Unimanual .
+
+:perfume_311 rdf:type :Artifact ;
+    :category "perfume" ;
+    :description "A perfume, in closet_11" ;
+    :isOntopOf :dressing_table_96 ;
+    :affords :Unimanual .
+
+:mirror_99 rdf:type :Artifact ;
+    :category "mirror" ;
+    :description "A mirror, in corridor_14" ;
+    :isOnFloorOf :corridor_14 .
+
+:sink_100 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in corridor_14" ;
+    :isOnFloorOf :corridor_14 ;
+    :affords :Containment .
+
+:storage_cabinet_101 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in corridor_14" ;
+    :isOnFloorOf :corridor_14 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:cake_111 rdf:type :Artifact ;
+    :category "cake" ;
+    :description "A cake, in dining_room_15" ;
+    :isOntopOf :plate_110 ;
+    :affords :Unimanual .
+
+:chair_103 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_104 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_105 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_106 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_107 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_108 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:plate_109 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in dining_room_15" ;
+    :isOntopOf :round_dining_table_102 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:plate_110 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:round_dining_table_102 rdf:type :Artifact ;
+    :category "round dining table" ;
+    :description "A round dining table, in dining_room_15" ;
+    :isOnFloorOf :dining_room_15 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:beer_glass_123 rdf:type :Artifact ;
+    :category "beer glass" ;
+    :description "A beer glass, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:beer_glass_124 rdf:type :Artifact ;
+    :category "beer glass" ;
+    :description "A beer glass, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:chair_113 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_114 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_115 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_116 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_117 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_118 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:champagne_glass_125 rdf:type :Artifact ;
+    :category "champagne glass" ;
+    :description "A champagne glass, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:cupboard_119 rdf:type :Artifact ;
+    :category "cupboard" ;
+    :description "A cupboard, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:decanter_126 rdf:type :Artifact ;
+    :category "decanter" ;
+    :description "A decanter, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:desk_127 rdf:type :Artifact ;
+    :category "desk" ;
+    :description "A desk, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:dining_table_112 rdf:type :Artifact ;
+    :category "dining table" ;
+    :description "A dining table, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:pepper_shaker_129 rdf:type :Artifact ;
+    :category "pepper shaker" ;
+    :description "A pepper shaker, in dining_room_16" ;
+    :isOntopOf :desk_127 ;
+    :affords :Unimanual .
+
+:salt_shaker_128 rdf:type :Artifact ;
+    :category "salt shaker" ;
+    :description "A salt shaker, in dining_room_16" ;
+    :isOntopOf :desk_127 ;
+    :affords :Unimanual .
+
+:storage_cabinet_120 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in dining_room_16" ;
+    :isOnFloorOf :dining_room_16 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:sugar_bowl_130 rdf:type :Artifact ;
+    :category "sugar bowl" ;
+    :description "A sugar bowl, in dining_room_16" ;
+    :isOntopOf :desk_127 ;
+    :affords :Unimanual .
+
+:wine_glass_121 rdf:type :Artifact ;
+    :category "wine glass" ;
+    :description "A wine glass, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:wine_glass_122 rdf:type :Artifact ;
+    :category "wine glass" ;
+    :description "A wine glass, in dining_room_16" ;
+    :isInsideOf :cupboard_119 ;
+    :affords :Unimanual .
+
+:chair_132 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_133 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:cupboard_134 rdf:type :Artifact ;
+    :category "cupboard" ;
+    :description "A cupboard, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:drawer_135 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:garlic_powder_322 rdf:type :Artifact ;
+    :category "garlic_powder" ;
+    :description "A garlic_powder, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:grape_138 rdf:type :Artifact ;
+    :category "grape" ;
+    :description "A grape, in dining_room_17" ;
+    :isOntopOf :plate_137 ;
+    :affords :Unimanual .
+
+:hot_sauce_321 rdf:type :Artifact ;
+    :category "hot_sauce" ;
+    :description "A hot_sauce, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:olive_oil_318 rdf:type :Artifact ;
+    :category "olive_oil" ;
+    :description "A olive_oil, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:pepper_317 rdf:type :Artifact ;
+    :category "pepper" ;
+    :description "A pepper, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:plate_136 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in dining_room_17" ;
+    :isOntopOf :round_dining_table_131 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:plate_137 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:round_dining_table_131 rdf:type :Artifact ;
+    :category "round dining table" ;
+    :description "A round dining table, in dining_room_17" ;
+    :isOnFloorOf :dining_room_17 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:salt_316 rdf:type :Artifact ;
+    :category "salt" ;
+    :description "A salt, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:soy_sauce_320 rdf:type :Artifact ;
+    :category "soy_sauce" ;
+    :description "A soy_sauce, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:vinegar_319 rdf:type :Artifact ;
+    :category "vinegar" ;
+    :description "A vinegar, in dining_room_17" ;
+    :isInsideOf :cupboard_134 ;
+    :affords :Unimanual .
+
+:blueprint_145 rdf:type :Artifact ;
+    :category "blueprint" ;
+    :description "A blueprint, in home_office_18" ;
+    :isOntopOf :desk_139 ;
+    :affords :Unimanual .
+
+:bookshelf_140 rdf:type :Artifact ;
+    :category "bookshelf" ;
+    :description "A bookshelf, in home_office_18" ;
+    :isOnFloorOf :home_office_18 ;
+    :affords :Containment ;
+    :affords :Support .
+
+:calendar_147 rdf:type :Artifact ;
+    :category "calendar" ;
+    :description "A calendar, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:chair_142 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in home_office_18" ;
+    :isOnFloorOf :home_office_18 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:desk_139 rdf:type :Artifact ;
+    :category "desk" ;
+    :description "A desk, in home_office_18" ;
+    :isOnFloorOf :home_office_18 ;
+    :affords :Support .
+
+:globe_143 rdf:type :Artifact ;
+    :category "globe" ;
+    :description "A globe, in home_office_18" ;
+    :isOntopOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:laptop_144 rdf:type :Artifact ;
+    :category "laptop" ;
+    :description "A laptop, in home_office_18" ;
+    :isOntopOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_146 rdf:type :Artifact ;
+    :category "leather" ;
+    :description "A leather, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:leather_conditioner_329 rdf:type :Artifact ;
+    :category "leather_conditioner" ;
+    :description "A leather_conditioner, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_glue_328 rdf:type :Artifact ;
+    :category "leather_glue" ;
+    :description "A leather_glue, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_guide_book_331 rdf:type :Artifact ;
+    :category "leather_guide_book" ;
+    :description "A leather_guide_book, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:leather_knife_326 rdf:type :Artifact ;
+    :category "leather_knife" ;
+    :description "A leather_knife, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_needle_324 rdf:type :Artifact ;
+    :category "leather_needle" ;
+    :description "A leather_needle, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_pattern_330 rdf:type :Artifact ;
+    :category "leather_pattern" ;
+    :description "A leather_pattern, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:leather_punch_323 rdf:type :Artifact ;
+    :category "leather_punch" ;
+    :description "A leather_punch, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_ruler_332 rdf:type :Artifact ;
+    :category "leather_ruler" ;
+    :description "A leather_ruler, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:leather_stamp_327 rdf:type :Artifact ;
+    :category "leather_stamp" ;
+    :description "A leather_stamp, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:leather_thread_325 rdf:type :Artifact ;
+    :category "leather_thread" ;
+    :description "A leather_thread, in home_office_18" ;
+    :isInsideOf :storage_cabinet_141 ;
+    :affords :Unimanual .
+
+:shoe_148 rdf:type :Artifact ;
+    :category "shoe" ;
+    :description "A shoe, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:shoe_149 rdf:type :Artifact ;
+    :category "shoe" ;
+    :description "A shoe, in home_office_18" ;
+    :isOntopOf :desk_139 ;
+    :affords :Unimanual .
+
+:sneaker_150 rdf:type :Artifact ;
+    :category "sneaker" ;
+    :description "A sneaker, in home_office_18" ;
+    :isOntopOf :bookshelf_140 ;
+    :affords :Unimanual .
+
+:storage_cabinet_141 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in home_office_18" ;
+    :isOnFloorOf :home_office_18 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:bowl_341 rdf:type :Artifact ;
+    :category "bowl" ;
+    :description "A bowl, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:container_345 rdf:type :Artifact ;
+    :category "container" ;
+    :description "A container, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean .
+
+:cup_343 rdf:type :Artifact ;
+    :category "cup" ;
+    :description "A cup, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:cupboard_152 rdf:type :Artifact ;
+    :category "cupboard" ;
+    :description "A cupboard, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:cutting_board_335 rdf:type :Artifact ;
+    :category "cutting_board" ;
+    :description "A cutting_board, in kitchen_19" ;
+    :isInsideOf :cupboard_152 ;
+    :affords :Unimanual .
+
+:dishwasher_156 rdf:type :Artifact ;
+    :category "dishwasher" ;
+    :description "A dishwasher, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Unimanual .
+
+:drawer_153 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:frying_pan_333 rdf:type :Artifact ;
+    :category "frying_pan" ;
+    :description "A frying_pan, in kitchen_19" ;
+    :isInsideOf :cupboard_152 ;
+    :affords :Unimanual .
+
+:gas_stove_157 rdf:type :Artifact ;
+    :category "gas stove" ;
+    :description "A gas stove, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Unimanual .
+
+:knife_336 rdf:type :Artifact ;
+    :category "knife" ;
+    :description "A knife, in kitchen_19" ;
+    :isInsideOf :drawer_153 ;
+    :affords :Unimanual .
+
+:ladle_338 rdf:type :Artifact ;
+    :category "ladle" ;
+    :description "A ladle, in kitchen_19" ;
+    :isInsideOf :drawer_153 ;
+    :affords :Unimanual .
+
+:measuring_cup_347 rdf:type :Artifact ;
+    :category "measuring_cup" ;
+    :description "A measuring_cup, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Unimanual .
+
+:mug_344 rdf:type :Artifact ;
+    :category "mug" ;
+    :description "A mug, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:plate_342 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:pot_334 rdf:type :Artifact ;
+    :category "pot" ;
+    :description "A pot, in kitchen_19" ;
+    :isInsideOf :cupboard_152 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:refrigerator_151 rdf:type :Artifact ;
+    :category "refrigerator" ;
+    :description "A refrigerator, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:sink_155 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Containment .
+
+:spatula_337 rdf:type :Artifact ;
+    :category "spatula" ;
+    :description "A spatula, in kitchen_19" ;
+    :isInsideOf :drawer_153 ;
+    :affords :Unimanual .
+
+:storage_cabinet_154 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in kitchen_19" ;
+    :isOnFloorOf :kitchen_19 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:tongs_340 rdf:type :Artifact ;
+    :category "tongs" ;
+    :description "A tongs, in kitchen_19" ;
+    :isInsideOf :drawer_153 ;
+    :affords :Unimanual .
+
+:tupperware_346 rdf:type :Artifact ;
+    :category "tupperware" ;
+    :description "A tupperware, in kitchen_19" ;
+    :isInsideOf :storage_cabinet_154 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean .
+
+:whisk_339 rdf:type :Artifact ;
+    :category "whisk" ;
+    :description "A whisk, in kitchen_19" ;
+    :isInsideOf :drawer_153 ;
+    :affords :Unimanual .
+
+:beef_354 rdf:type :Artifact ;
+    :category "beef" ;
+    :description "A beef, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:bouquet_176 rdf:type :Artifact ;
+    :category "bouquet" ;
+    :description "A bouquet, in kitchen_20" ;
+    :isOntopOf :drawer_167 ;
+    :affords :Unimanual .
+
+:bread_172 rdf:type :Artifact ;
+    :category "bread" ;
+    :description "A bread, in kitchen_20" ;
+    :isOntopOf :drawer_167 ;
+    :affords :Unimanual .
+
+:bread_364 rdf:type :Artifact ;
+    :category "bread" ;
+    :description "A bread, in kitchen_20" ;
+    :isInsideOf :storage_cabinet_166 ;
+    :affords :Unimanual .
+
+:butter_351 rdf:type :Artifact ;
+    :category "butter" ;
+    :description "A butter, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:canned_food_363 rdf:type :Artifact ;
+    :category "canned_food" ;
+    :description "A canned_food, in kitchen_20" ;
+    :isInsideOf :storage_cabinet_166 ;
+    :affords :Unimanual .
+
+:cereal_362 rdf:type :Artifact ;
+    :category "cereal" ;
+    :description "A cereal, in kitchen_20" ;
+    :isInsideOf :cupboard_165 ;
+    :affords :Unimanual .
+
+:cheese_350 rdf:type :Artifact ;
+    :category "cheese" ;
+    :description "A cheese, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:chicken_353 rdf:type :Artifact ;
+    :category "chicken" ;
+    :description "A chicken, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:chips_366 rdf:type :Artifact ;
+    :category "chips" ;
+    :description "A chips, in kitchen_20" ;
+    :isInsideOf :storage_cabinet_166 ;
+    :affords :Unimanual .
+
+:coffee_machine_170 rdf:type :Artifact ;
+    :category "coffee machine" ;
+    :description "A coffee machine, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:cookies_365 rdf:type :Artifact ;
+    :category "cookies" ;
+    :description "A cookies, in kitchen_20" ;
+    :isInsideOf :storage_cabinet_166 ;
+    :affords :Unimanual .
+
+:cupboard_165 rdf:type :Artifact ;
+    :category "cupboard" ;
+    :description "A cupboard, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:dishwasher_168 rdf:type :Artifact ;
+    :category "dishwasher" ;
+    :description "A dishwasher, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Unimanual .
+
+:drawer_167 rdf:type :Artifact ;
+    :category "drawer" ;
+    :description "A drawer, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:eggs_349 rdf:type :Artifact ;
+    :category "eggs" ;
+    :description "A eggs, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:electric_kettle_171 rdf:type :Artifact ;
+    :category "electric kettle" ;
+    :description "A electric kettle, in kitchen_20" ;
+    :isOntopOf :oven_161 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isOpen "false"^^xsd:boolean ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:flour_360 rdf:type :Artifact ;
+    :category "flour" ;
+    :description "A flour, in kitchen_20" ;
+    :isInsideOf :cupboard_165 ;
+    :affords :Unimanual .
+
+:fruit_356 rdf:type :Artifact ;
+    :category "fruit" ;
+    :description "A fruit, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:gas_stove_162 rdf:type :Artifact ;
+    :category "gas stove" ;
+    :description "A gas stove, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Unimanual .
+
+:induction_163 rdf:type :Artifact ;
+    :category "induction" ;
+    :description "A induction, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Unimanual .
+
+:island_table_158 rdf:type :Artifact ;
+    :category "island table" ;
+    :description "A island table, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Support .
+
+:juice_357 rdf:type :Artifact ;
+    :category "juice" ;
+    :description "A juice, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:microwave_169 rdf:type :Artifact ;
+    :category "microwave" ;
+    :description "A microwave, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Switchable ;
+    :isOpen "false"^^xsd:boolean ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:milk_348 rdf:type :Artifact ;
+    :category "milk" ;
+    :description "A milk, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:nuts_367 rdf:type :Artifact ;
+    :category "nuts" ;
+    :description "A nuts, in kitchen_20" ;
+    :isInsideOf :drawer_167 ;
+    :affords :Unimanual .
+
+:oven_161 rdf:type :Artifact ;
+    :category "oven" ;
+    :description "A oven, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Switchable ;
+    :isOpen "false"^^xsd:boolean ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:pasta_359 rdf:type :Artifact ;
+    :category "pasta" ;
+    :description "A pasta, in kitchen_20" ;
+    :isInsideOf :cupboard_165 ;
+    :affords :Unimanual .
+
+:pineapple_175 rdf:type :Artifact ;
+    :category "pineapple" ;
+    :description "A pineapple, in kitchen_20" ;
+    :isOntopOf :plate_174 ;
+    :affords :Unimanual .
+
+:plate_173 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in kitchen_20" ;
+    :isOntopOf :island_table_158 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:plate_174 rdf:type :Artifact ;
+    :category "plate" ;
+    :description "A plate, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:refrigerator_164 rdf:type :Artifact ;
+    :category "refrigerator" ;
+    :description "A refrigerator, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :isOpen "false"^^xsd:boolean .
+
+:rice_358 rdf:type :Artifact ;
+    :category "rice" ;
+    :description "A rice, in kitchen_20" ;
+    :isInsideOf :cupboard_165 ;
+    :affords :Unimanual .
+
+:sink_159 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment .
+
+:sink_160 rdf:type :Artifact ;
+    :category "sink" ;
+    :description "A sink, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment .
+
+:storage_cabinet_166 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in kitchen_20" ;
+    :isOnFloorOf :kitchen_20 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:sugar_361 rdf:type :Artifact ;
+    :category "sugar" ;
+    :description "A sugar, in kitchen_20" ;
+    :isInsideOf :cupboard_165 ;
+    :affords :Unimanual .
+
+:vegetables_355 rdf:type :Artifact ;
+    :category "vegetables" ;
+    :description "A vegetables, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Support ;
+    :affords :Unimanual .
+
+:yogurt_352 rdf:type :Artifact ;
+    :category "yogurt" ;
+    :description "A yogurt, in kitchen_20" ;
+    :isInsideOf :refrigerator_164 ;
+    :affords :Unimanual .
+
+:antique_378 rdf:type :Artifact ;
+    :category "antique" ;
+    :description "A antique, in living_room_21" ;
+    :isInsideOf :wall_cabinet_177 ;
+    :affords :Unimanual .
+
+:book_376 rdf:type :Artifact ;
+    :category "book" ;
+    :description "A book, in living_room_21" ;
+    :isInsideOf :wall_cabinet_177 ;
+    :affords :Unimanual .
+
+:candle_375 rdf:type :Artifact ;
+    :category "candle" ;
+    :description "A candle, in living_room_21" ;
+    :isInsideOf :wall_cabinet_178 ;
+    :affords :Unimanual .
+
+:cushion_181 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_21" ;
+    :isOntopOf :sofa_180 ;
+    :affords :Unimanual .
+
+:cushion_182 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_21" ;
+    :isOntopOf :sofa_180 ;
+    :affords :Unimanual .
+
+:cushion_183 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_21" ;
+    :isOntopOf :sofa_180 ;
+    :affords :Unimanual .
+
+:cushion_184 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_21" ;
+    :isOntopOf :sofa_180 ;
+    :affords :Unimanual .
+
+:cushion_185 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_21" ;
+    :isOntopOf :sofa_180 ;
+    :affords :Unimanual .
+
+:decorative_box_374 rdf:type :Artifact ;
+    :category "decorative_box" ;
+    :description "A decorative_box, in living_room_21" ;
+    :isInsideOf :wall_cabinet_177 ;
+    :affords :Unimanual .
+
+:fireplace_179 rdf:type :Artifact ;
+    :category "fireplace" ;
+    :description "A fireplace, in living_room_21" ;
+    :isOnFloorOf :living_room_21 ;
+    :affords :Unimanual .
+
+:ornament_379 rdf:type :Artifact ;
+    :category "ornament" ;
+    :description "A ornament, in living_room_21" ;
+    :isInsideOf :wall_cabinet_178 ;
+    :affords :Unimanual .
+
+:photo_frame_372 rdf:type :Artifact ;
+    :category "photo_frame" ;
+    :description "A photo_frame, in living_room_21" ;
+    :isInsideOf :wall_cabinet_177 ;
+    :affords :Unimanual .
+
+:sculpture_377 rdf:type :Artifact ;
+    :category "sculpture" ;
+    :description "A sculpture, in living_room_21" ;
+    :isInsideOf :wall_cabinet_178 ;
+    :affords :Unimanual .
+
+:sofa_180 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in living_room_21" ;
+    :isOnFloorOf :living_room_21 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:vase_373 rdf:type :Artifact ;
+    :category "vase" ;
+    :description "A vase, in living_room_21" ;
+    :isInsideOf :wall_cabinet_178 ;
+    :affords :Unimanual .
+
+:wall_cabinet_177 rdf:type :Artifact ;
+    :category "wall cabinet" ;
+    :description "A wall cabinet, in living_room_21" ;
+    :isOnFloorOf :living_room_21 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:wall_cabinet_178 rdf:type :Artifact ;
+    :category "wall cabinet" ;
+    :description "A wall cabinet, in living_room_21" ;
+    :isOnFloorOf :living_room_21 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:antique_198 rdf:type :Artifact ;
+    :category "antique" ;
+    :description "A antique, in living_room_22" ;
+    :isInsideOf :wall_cabinet_191 ;
+    :affords :Unimanual .
+
+:antique_199 rdf:type :Artifact ;
+    :category "antique" ;
+    :description "A antique, in living_room_22" ;
+    :isInsideOf :wall_cabinet_192 ;
+    :affords :Unimanual .
+
+:book_202 rdf:type :Artifact ;
+    :category "book" ;
+    :description "A book, in living_room_22" ;
+    :isOntopOf :round_side_table_186 ;
+    :affords :Unimanual .
+
+:book_203 rdf:type :Artifact ;
+    :category "book" ;
+    :description "A book, in living_room_22" ;
+    :isOntopOf :desk_193 ;
+    :affords :Unimanual .
+
+:book_204 rdf:type :Artifact ;
+    :category "book" ;
+    :description "A book, in living_room_22" ;
+    :isOntopOf :desk_193 ;
+    :affords :Unimanual .
+
+:chair_187 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:chair_188 rdf:type :Artifact ;
+    :category "chair" ;
+    :description "A chair, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:cushion_194 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_22" ;
+    :isOntopOf :chair_187 ;
+    :affords :Unimanual .
+
+:cushion_195 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_22" ;
+    :isOntopOf :chair_188 ;
+    :affords :Unimanual .
+
+:desk_193 rdf:type :Artifact ;
+    :category "desk" ;
+    :description "A desk, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Support .
+
+:fireplace_189 rdf:type :Artifact ;
+    :category "fireplace" ;
+    :description "A fireplace, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Unimanual .
+
+:mug_205 rdf:type :Artifact ;
+    :category "mug" ;
+    :description "A mug, in living_room_22" ;
+    :isOntopOf :desk_193 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:mug_206 rdf:type :Artifact ;
+    :category "mug" ;
+    :description "A mug, in living_room_22" ;
+    :isOntopOf :desk_193 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:pottery_196 rdf:type :Artifact ;
+    :category "pottery" ;
+    :description "A pottery, in living_room_22" ;
+    :isInsideOf :wall_cabinet_191 ;
+    :affords :Unimanual .
+
+:pottery_197 rdf:type :Artifact ;
+    :category "pottery" ;
+    :description "A pottery, in living_room_22" ;
+    :isInsideOf :wall_cabinet_192 ;
+    :affords :Unimanual .
+
+:round_side_table_186 rdf:type :Artifact ;
+    :category "round side table" ;
+    :description "A round side table, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Support .
+
+:sculpture_200 rdf:type :Artifact ;
+    :category "sculpture" ;
+    :description "A sculpture, in living_room_22" ;
+    :isInsideOf :wall_cabinet_191 ;
+    :affords :Unimanual .
+
+:sculpture_201 rdf:type :Artifact ;
+    :category "sculpture" ;
+    :description "A sculpture, in living_room_22" ;
+    :isInsideOf :wall_cabinet_192 ;
+    :affords :Unimanual .
+
+:sofa_190 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:wall_cabinet_191 rdf:type :Artifact ;
+    :category "wall cabinet" ;
+    :description "A wall cabinet, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:wall_cabinet_192 rdf:type :Artifact ;
+    :category "wall cabinet" ;
+    :description "A wall cabinet, in living_room_22" ;
+    :isOnFloorOf :living_room_22 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:armchair_209 rdf:type :Artifact ;
+    :category "armchair" ;
+    :description "A armchair, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:armchair_210 rdf:type :Artifact ;
+    :category "armchair" ;
+    :description "A armchair, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:candle_224 rdf:type :Artifact ;
+    :category "candle" ;
+    :description "A candle, in living_room_23" ;
+    :isOntopOf :round_side_table_212 ;
+    :affords :Unimanual .
+
+:candle_225 rdf:type :Artifact ;
+    :category "candle" ;
+    :description "A candle, in living_room_23" ;
+    :isOntopOf :round_side_table_212 ;
+    :affords :Unimanual .
+
+:coffee_cup_228 rdf:type :Artifact ;
+    :category "coffee cup" ;
+    :description "A coffee cup, in living_room_23" ;
+    :isOntopOf :tray_227 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:coffee_cup_229 rdf:type :Artifact ;
+    :category "coffee cup" ;
+    :description "A coffee cup, in living_room_23" ;
+    :isOntopOf :tray_227 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:coffee_cup_230 rdf:type :Artifact ;
+    :category "coffee cup" ;
+    :description "A coffee cup, in living_room_23" ;
+    :isOntopOf :tray_227 ;
+    :affords :Containment ;
+    :affords :Unimanual .
+
+:console_207 rdf:type :Artifact ;
+    :category "console" ;
+    :description "A console, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Support .
+
+:cushion_219 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_23" ;
+    :isOntopOf :sofa_208 ;
+    :affords :Unimanual .
+
+:cushion_220 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_23" ;
+    :isOntopOf :sofa_208 ;
+    :affords :Unimanual .
+
+:cushion_221 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_23" ;
+    :isOntopOf :sofa_208 ;
+    :affords :Unimanual .
+
+:cushion_222 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_23" ;
+    :isOntopOf :armchair_209 ;
+    :affords :Unimanual .
+
+:cushion_223 rdf:type :Artifact ;
+    :category "cushion" ;
+    :description "A cushion, in living_room_23" ;
+    :isOntopOf :armchair_210 ;
+    :affords :Unimanual .
+
+:dresser_217 rdf:type :Artifact ;
+    :category "dresser" ;
+    :description "A dresser, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Support .
+
+:round_side_table_212 rdf:type :Artifact ;
+    :category "round side table" ;
+    :description "A round side table, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Support .
+
+:sculpture_218 rdf:type :Artifact ;
+    :category "sculpture" ;
+    :description "A sculpture, in living_room_23" ;
+    :isOntopOf :console_207 ;
+    :affords :Unimanual .
+
+:sofa_208 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:tray_226 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in living_room_23" ;
+    :isOntopOf :round_side_table_212 ;
+    :affords :Unimanual .
+
+:tray_227 rdf:type :Artifact ;
+    :category "tray" ;
+    :description "A tray, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Unimanual .
+
+:tv_211 rdf:type :Artifact ;
+    :category "tv" ;
+    :description "A tv, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual ;
+    :affords :Switchable ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:wall_painting_213 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual .
+
+:wall_painting_214 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual .
+
+:wall_painting_215 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual .
+
+:wall_painting_216 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in living_room_23" ;
+    :isOnFloorOf :living_room_23 ;
+    :affords :Bimanual .
+
+:bench_231 rdf:type :Artifact ;
+    :category "bench" ;
+    :description "A bench, in lobby_24" ;
+    :isOnFloorOf :lobby_24 ;
+    :affords :Support .
+
+:brochure_370 rdf:type :Artifact ;
+    :category "brochure" ;
+    :description "A brochure, in lobby_24" ;
+    :isInsideOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:flower_vase_239 rdf:type :Artifact ;
+    :category "flower vase" ;
+    :description "A flower vase, in lobby_24" ;
+    :isOntopOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:flower_vase_240 rdf:type :Artifact ;
+    :category "flower vase" ;
+    :description "A flower vase, in lobby_24" ;
+    :isOntopOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:key_holder_371 rdf:type :Artifact ;
+    :category "key_holder" ;
+    :description "A key_holder, in lobby_24" ;
+    :isInsideOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:lamp_238 rdf:type :Artifact ;
+    :category "lamp" ;
+    :description "A lamp, in lobby_24" ;
+    :isOntopOf :storage_cabinet_232 ;
+    :affords :Switchable ;
+    :affords :Unimanual ;
+    :isSwitchedOn "false"^^xsd:boolean .
+
+:magazine_369 rdf:type :Artifact ;
+    :category "magazine" ;
+    :description "A magazine, in lobby_24" ;
+    :isInsideOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:sofa_234 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in lobby_24" ;
+    :isOntopOf :bench_231 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:sofa_235 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in lobby_24" ;
+    :isOntopOf :bench_231 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:sofa_236 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in lobby_24" ;
+    :isOntopOf :bench_231 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:sofa_237 rdf:type :Artifact ;
+    :category "sofa" ;
+    :description "A sofa, in lobby_24" ;
+    :isOntopOf :bench_231 ;
+    :affords :Bimanual ;
+    :affords :Support .
+
+:storage_cabinet_232 rdf:type :Artifact ;
+    :category "storage cabinet" ;
+    :description "A storage cabinet, in lobby_24" ;
+    :isOnFloorOf :lobby_24 ;
+    :affords :Containment ;
+    :affords :Openable ;
+    :affords :Support ;
+    :isOpen "false"^^xsd:boolean .
+
+:umbrella_368 rdf:type :Artifact ;
+    :category "umbrella" ;
+    :description "A umbrella, in lobby_24" ;
+    :isInsideOf :storage_cabinet_232 ;
+    :affords :Unimanual .
+
+:wall_painting_233 rdf:type :Artifact ;
+    :category "wall painting" ;
+    :description "A wall painting, in lobby_24" ;
+    :isOnFloorOf :lobby_24 ;
+    :affords :Bimanual .
+
+:dumbbell_243 rdf:type :Artifact ;
+    :category "dumbbell" ;
+    :description "A dumbbell, in playroom_25" ;
+    :isOnFloorOf :playroom_25 ;
+    :affords :Unimanual .
+
+:dumbbell_244 rdf:type :Artifact ;
+    :category "dumbbell" ;
+    :description "A dumbbell, in playroom_25" ;
+    :isOnFloorOf :playroom_25 ;
+    :affords :Unimanual .
+
+:exercise_ball_242 rdf:type :Artifact ;
+    :category "exercise ball" ;
+    :description "A exercise ball, in playroom_25" ;
+    :isOnFloorOf :playroom_25 ;
+    :affords :Unimanual .
+
+:yoga_mat_241 rdf:type :Artifact ;
+    :category "yoga mat" ;
+    :description "A yoga mat, in playroom_25" ;
+    :isOnFloorOf :playroom_25 ;
+    :affords :Unimanual .
+
+:ladder_72 rdf:type :Artifact ;
+    :category "ladder" ;
+    :description "A ladder, in staircase_26" ;
+    :isOnFloorOf :staircase_26 ;
+    :affords :Bimanual .
+
+:left_hand rdf:type :Hand .
+
+:right_hand rdf:type :Hand .
+
+:robot1 rdf:type :Robot ;
+    :description "Main service robot in Klickitat building" ;
+    :robotIsInSpace :corridor_14 ;
+    :hasHand :left_hand ;
+    :hasHand :right_hand .

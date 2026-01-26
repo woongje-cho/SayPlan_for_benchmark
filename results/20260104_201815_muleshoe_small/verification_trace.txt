@@ -1,0 +1,45 @@
+
+[Simulator Trace] Start Plan Verification
+Initial State: Agent at corridor_11
+Step 1: Attempting move ['robot1', 'corridor_11', 'opening_6']
+  -> Success. New Agent Pos: opening_6
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 2: Attempting move ['robot1', 'opening_6', 'lobby_19']
+  -> Success. New Agent Pos: lobby_19
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 3: Attempting move ['robot1', 'lobby_19', 'opening_5']
+  -> Success. New Agent Pos: opening_5
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 4: Attempting move ['robot1', 'opening_5', 'dining_room_14']
+  -> Success. New Agent Pos: dining_room_14
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 5: Attempting access ['robot1', 'wine_glass_52', 'dining_room_14']
+  -> Success. New Agent Pos: dining_room_14
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 6: Attempting pick-one-hand ['robot1', 'left_hand', 'wine_glass_52']
+  -> Success. New Agent Pos: dining_room_14
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 7: Attempting move ['robot1', 'dining_room_14', 'door_1']
+  -> Success. New Agent Pos: door_1
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 8: Attempting move ['robot1', 'door_1', 'kitchen_16']
+  -> Success. New Agent Pos: kitchen_16
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 9: Attempting move ['robot1', 'kitchen_16', 'opening_2']
+  -> Success. New Agent Pos: opening_2
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 10: Attempting move ['robot1', 'opening_2', 'dining_room_13']
+  -> Success. New Agent Pos: dining_room_13
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 11: Attempting access ['robot1', 'dining_table_118', 'dining_room_13']
+  -> Success. New Agent Pos: dining_room_13
+  -> Hands: {'left_hand': 'wine_glass_52', 'right_hand': None}
+Step 12: Attempting place-on-one-hand ['robot1', 'left_hand', 'wine_glass_52', 'dining_table_118']
+  -> Success. New Agent Pos: dining_room_13
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 13: Attempting done []
+  -> Success. New Agent Pos: dining_room_13
+  -> Hands: {'left_hand': None, 'right_hand': None}
+[Simulator Trace] Plan Execution Completed Successfully.
+
+

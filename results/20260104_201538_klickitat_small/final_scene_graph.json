@@ -1,0 +1,796 @@
+{
+  "name": "klickitat",
+  "Floors": {
+    "Floor_A": {
+      "rooms": {
+        "bathroom_1": {
+          "artifact": {
+            "sink_71": {
+              "accessible": true,
+              "affordance": [
+                "Containment"
+              ],
+              "state": "free",
+              "id": 71,
+              "parent_id": "bathroom_1"
+            },
+            "toilet_57": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Support"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 57,
+              "parent_id": "bathroom_1"
+            }
+          },
+          "hasPathTo": [
+            "door_2"
+          ]
+        },
+        "bedroom_6": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_1",
+            "door_2"
+          ]
+        },
+        "dining_room_15": {
+          "artifact": {
+            "chair_16": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 16,
+              "parent_id": "dining_room_15"
+            },
+            "chair_15": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 15,
+              "parent_id": "dining_room_15"
+            },
+            "dining_table_53": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Support"
+              ],
+              "state": "free",
+              "id": 53,
+              "parent_id": "dining_room_15"
+            },
+            "chair_17": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 17,
+              "parent_id": "dining_room_15"
+            }
+          },
+          "hasPathTo": [
+            "opening_1"
+          ]
+        },
+        "kitchen_19": {
+          "artifact": {
+            "oven_66": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Switchable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 66,
+              "parent_id": "kitchen_19"
+            },
+            "microwave_62": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Switchable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 62,
+              "parent_id": "kitchen_19"
+            },
+            "refrigerator_77": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Containment",
+                "Openable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 77,
+              "parent_id": "kitchen_19"
+            },
+            "sink_69": {
+              "accessible": true,
+              "affordance": [
+                "Containment"
+              ],
+              "state": "free",
+              "id": 69,
+              "parent_id": "kitchen_19"
+            }
+          },
+          "hasPathTo": [
+            "opening_2"
+          ]
+        },
+        "living_room_21": {
+          "artifact": {
+            "couch_32": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Support"
+              ],
+              "state": "free",
+              "id": 32,
+              "parent_id": "living_room_21"
+            }
+          },
+          "hasPathTo": [
+            "door_1",
+            "opening_1",
+            "opening_2",
+            "stairs_1"
+          ]
+        },
+        "staircase_26": {
+          "artifact": {},
+          "hasPathTo": [
+            "stairs_1",
+            "stairs_7"
+          ]
+        },
+        "door_1": {
+          "artifact": {},
+          "hasPathTo": [
+            "bedroom_6",
+            "living_room_21"
+          ]
+        },
+        "door_2": {
+          "artifact": {},
+          "hasPathTo": [
+            "bathroom_1",
+            "bedroom_6"
+          ]
+        },
+        "opening_1": {
+          "artifact": {},
+          "hasPathTo": [
+            "dining_room_15",
+            "living_room_21"
+          ]
+        },
+        "opening_2": {
+          "artifact": {},
+          "hasPathTo": [
+            "kitchen_19",
+            "living_room_21"
+          ]
+        },
+        "stairs_1": {
+          "artifact": {},
+          "hasPathTo": [
+            "living_room_21",
+            "staircase_26"
+          ]
+        }
+      }
+    },
+    "Floor_B": {
+      "rooms": {
+        "stairs_7": {
+          "artifact": {},
+          "hasPathTo": [
+            "living_room_22",
+            "staircase_26"
+          ]
+        },
+        "bathroom_2": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_4"
+          ]
+        },
+        "corridor_12": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_5",
+            "opening_3",
+            "opening_4",
+            "stairs_2"
+          ]
+        },
+        "dining_room_16": {
+          "artifact": {
+            "chair_22": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 22,
+              "parent_id": "dining_room_16"
+            },
+            "dining_table_54": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Support"
+              ],
+              "state": "free",
+              "id": 54,
+              "parent_id": "dining_room_16"
+            },
+            "potted_plant_49": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 49,
+              "parent_id": "dining_room_16"
+            },
+            "chair_20": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 20,
+              "parent_id": "dining_room_16"
+            },
+            "potted_plant_50": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 50,
+              "parent_id": "dining_room_16"
+            },
+            "chair_21": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 21,
+              "parent_id": "dining_room_16"
+            },
+            "chair_19": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 19,
+              "parent_id": "dining_room_16"
+            },
+            "chair_18": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 18,
+              "parent_id": "dining_room_16"
+            }
+          },
+          "hasPathTo": [
+            "door_3",
+            "stairs_3"
+          ]
+        },
+        "dining_room_17": {
+          "artifact": {
+            "cell_phone_61": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 61,
+              "parent_id": "dining_room_17"
+            },
+            "chair_25": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 25,
+              "parent_id": "dining_room_17"
+            },
+            "chair_24": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 24,
+              "parent_id": "dining_room_17"
+            },
+            "bowl_4": {
+              "accessible": true,
+              "affordance": [
+                "Containment",
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 4,
+              "parent_id": "dining_room_17"
+            },
+            "dining_table_55": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Support"
+              ],
+              "state": "free",
+              "id": 55,
+              "parent_id": "dining_room_17"
+            },
+            "chair_26": {
+              "accessible": true,
+              "affordance": [
+                "Support",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 26,
+              "parent_id": "dining_room_17"
+            }
+          },
+          "hasPathTo": [
+            "opening_3"
+          ]
+        },
+        "kitchen_20": {
+          "artifact": {
+            "oven_64": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Switchable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 64,
+              "parent_id": "kitchen_20"
+            },
+            "vase_83": {
+              "accessible": true,
+              "affordance": [
+                "Containment",
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 83,
+              "parent_id": "kitchen_20"
+            },
+            "refrigerator_76": {
+              "accessible": true,
+              "affordance": [
+                "Bimanual",
+                "Containment",
+                "Openable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 76,
+              "parent_id": "kitchen_20"
+            },
+            "potted_plant_43": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 43,
+              "parent_id": "kitchen_20"
+            },
+            "oven_65": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Switchable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 65,
+              "parent_id": "kitchen_20"
+            },
+            "bottle_3": {
+              "accessible": true,
+              "affordance": [
+                "Containment",
+                "Openable",
+                "Unimanual"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 3,
+              "parent_id": "kitchen_20"
+            },
+            "potted_plant_42": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 42,
+              "parent_id": "kitchen_20"
+            },
+            "sink_73": {
+              "accessible": true,
+              "affordance": [
+                "Containment"
+              ],
+              "state": "free",
+              "id": 73,
+              "parent_id": "kitchen_20"
+            },
+            "sink_72": {
+              "accessible": true,
+              "affordance": [
+                "Containment"
+              ],
+              "state": "free",
+              "id": 72,
+              "parent_id": "kitchen_20"
+            },
+            "microwave_63": {
+              "accessible": true,
+              "affordance": [
+                "Openable",
+                "Switchable"
+              ],
+              "state": {
+                "isOpen": false
+              },
+              "id": 63,
+              "parent_id": "kitchen_20"
+            },
+            "potted_plant_44": {
+              "accessible": true,
+              "affordance": [
+                "Unimanual"
+              ],
+              "state": "free",
+              "id": 44,
+              "parent_id": "kitchen_20"
+            }
+          },
+          "hasPathTo": [
+            "door_3",
+            "opening_4"
+          ]
+        },
+        "living_room_22": {
+          "artifact": {},
+          "hasPathTo": [
+            "stairs_2",
+            "stairs_7"
+          ]
+        },
+        "living_room_23": {
+          "artifact": {},
+          "hasPathTo": [
+            "stairs_3",
+            "stairs_4"
+          ]
+        },
+        "lobby_24": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_4",
+            "door_5",
+            "stairs_4",
+            "stairs_5",
+            "stairs_6"
+          ]
+        },
+        "staircase_27": {
+          "artifact": {},
+          "hasPathTo": [
+            "stairs_6",
+            "stairs_8"
+          ]
+        },
+        "staircase_28": {
+          "artifact": {},
+          "hasPathTo": [
+            "stairs_5",
+            "stairs_9"
+          ]
+        },
+        "door_3": {
+          "artifact": {},
+          "hasPathTo": [
+            "dining_room_16",
+            "kitchen_20"
+          ]
+        },
+        "door_4": {
+          "artifact": {},
+          "hasPathTo": [
+            "bathroom_2",
+            "lobby_24"
+          ]
+        },
+        "door_5": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_12",
+            "lobby_24"
+          ]
+        },
+        "opening_3": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_12",
+            "dining_room_17"
+          ]
+        },
+        "opening_4": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_12",
+            "kitchen_20"
+          ]
+        },
+        "stairs_2": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_12",
+            "living_room_22"
+          ]
+        },
+        "stairs_3": {
+          "artifact": {},
+          "hasPathTo": [
+            "dining_room_16",
+            "living_room_23"
+          ]
+        },
+        "stairs_4": {
+          "artifact": {},
+          "hasPathTo": [
+            "living_room_23",
+            "lobby_24"
+          ]
+        },
+        "stairs_5": {
+          "artifact": {},
+          "hasPathTo": [
+            "lobby_24",
+            "staircase_28"
+          ]
+        },
+        "stairs_6": {
+          "artifact": {},
+          "hasPathTo": [
+            "lobby_24",
+            "staircase_27"
+          ]
+        }
+      }
+    },
+    "Floor_C": {
+      "rooms": {
+        "stairs_8": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_14",
+            "staircase_27"
+          ]
+        },
+        "stairs_9": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_13",
+            "staircase_28"
+          ]
+        },
+        "bathroom_3": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_8"
+          ]
+        },
+        "bathroom_4": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_14"
+          ]
+        },
+        "bathroom_5": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_10"
+          ]
+        },
+        "bedroom_7": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_6",
+            "opening_5"
+          ]
+        },
+        "bedroom_8": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_12"
+          ]
+        },
+        "bedroom_9": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_13",
+            "door_14"
+          ]
+        },
+        "closet_10": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_7"
+          ]
+        },
+        "closet_11": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_7",
+            "door_8",
+            "door_9",
+            "opening_5"
+          ]
+        },
+        "corridor_13": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_6",
+            "stairs_9"
+          ]
+        },
+        "corridor_14": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_10",
+            "door_11",
+            "door_12",
+            "door_13",
+            "stairs_8"
+          ]
+        },
+        "home_office_18": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_11"
+          ]
+        },
+        "playroom_25": {
+          "artifact": {},
+          "hasPathTo": [
+            "door_9"
+          ]
+        },
+        "door_10": {
+          "artifact": {},
+          "hasPathTo": [
+            "bathroom_5",
+            "corridor_14"
+          ]
+        },
+        "door_11": {
+          "artifact": {},
+          "hasPathTo": [
+            "corridor_14",
+            "home_office_18"
+          ]
+        },
+        "door_12": {
+          "artifact": {},
+          "hasPathTo": [
+            "bedroom_8",
+            "corridor_14"
+          ]
+        },
+        "door_13": {
+          "artifact": {},
+          "hasPathTo": [
+            "bedroom_9",
+            "corridor_14"
+          ]
+        },
+        "door_14": {
+          "artifact": {},
+          "hasPathTo": [
+            "bathroom_4",
+            "bedroom_9"
+          ]
+        },
+        "door_6": {
+          "artifact": {},
+          "hasPathTo": [
+            "bedroom_7",
+            "corridor_13"
+          ]
+        },
+        "door_7": {
+          "artifact": {},
+          "hasPathTo": [
+            "closet_10",
+            "closet_11"
+          ]
+        },
+        "door_8": {
+          "artifact": {},
+          "hasPathTo": [
+            "bathroom_3",
+            "closet_11"
+          ]
+        },
+        "door_9": {
+          "artifact": {},
+          "hasPathTo": [
+            "closet_11",
+            "playroom_25"
+          ]
+        },
+        "opening_5": {
+          "artifact": {},
+          "hasPathTo": [
+            "bedroom_7",
+            "closet_11"
+          ]
+        }
+      }
+    }
+  },
+  "agent": {
+    "id": "robot1",
+    "robotIsInSpace": "corridor_12",
+    "holds": {
+      "left_hand": null,
+      "right_hand": null
+    }
+  }
+}

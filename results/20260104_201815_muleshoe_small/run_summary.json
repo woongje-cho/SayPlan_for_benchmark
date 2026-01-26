@@ -1,0 +1,29 @@
+{
+  "timestamp": "20260104_201815",
+  "arguments": {
+    "scene": "muleshoe",
+    "size": "small",
+    "goal": "Find a wine glass and put it on the dining table.",
+    "recursion_limit": 50
+  },
+  "execution_stats": {
+    "search_attempts": 5,
+    "plan_attempts": 1,
+    "error": null
+  },
+  "final_plan": [
+    "(move robot1 corridor_11 opening_6)",
+    "(move robot1 opening_6 lobby_19)",
+    "(move robot1 lobby_19 opening_5)",
+    "(move robot1 opening_5 dining_room_14)",
+    "(access robot1 wine_glass_52 dining_room_14)",
+    "(pick-one-hand robot1 left_hand wine_glass_52)",
+    "(move robot1 dining_room_14 door_1)",
+    "(move robot1 door_1 kitchen_16)",
+    "(move robot1 kitchen_16 opening_2)",
+    "(move robot1 opening_2 dining_room_13)",
+    "(access robot1 dining_table_118 dining_room_13)",
+    "(place-on-one-hand robot1 left_hand wine_glass_52 dining_table_118)",
+    "(done)"
+  ]
+}

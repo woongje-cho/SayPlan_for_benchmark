@@ -1,0 +1,7 @@
+[
+  "To find a book, I should explore rooms where books are likely to be found. The home office and living rooms are good candidates. Since the dining table is likely in a dining room, I should also explore dining rooms. I will start by expanding the home office.",
+  "I have already expanded the home office, which is a likely place to find a book. Now, I should explore the dining rooms to find the dining table. Since dining_room_18 is unexplored, I will expand this node next.",
+  "I have already explored the home office and dining room, but I haven't found the book yet. Since the living rooms are common places to find books, I should explore one of them next. I will expand living_room_30.",
+  "I have already explored the home office, dining room, and living room. I found the book in the living room and the dining table in the dining room. Since both the goal object and target location are visible, I should switch to planning mode.",
+  "I have identified the location of a book in the living room and the dining table in the dining room. I will generate a plan to move to the living room, pick up the book, and then move to the dining room to place the book on the dining table."
+]

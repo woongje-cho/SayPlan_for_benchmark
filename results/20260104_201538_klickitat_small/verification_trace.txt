@@ -1,0 +1,39 @@
+
+[Simulator Trace] Start Plan Verification
+Initial State: Agent at corridor_12
+Step 1: Attempting move ['robot1', 'corridor_12', 'opening_3']
+  -> Success. New Agent Pos: opening_3
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 2: Attempting move ['robot1', 'opening_3', 'dining_room_17']
+  -> Success. New Agent Pos: dining_room_17
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 3: Attempting access ['robot1', 'bowl_4', 'dining_room_17']
+  -> Success. New Agent Pos: dining_room_17
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 4: Attempting pick-one-hand ['robot1', 'left_hand', 'bowl_4']
+  -> Success. New Agent Pos: dining_room_17
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 5: Attempting move ['robot1', 'dining_room_17', 'opening_3']
+  -> Success. New Agent Pos: opening_3
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 6: Attempting move ['robot1', 'opening_3', 'corridor_12']
+  -> Success. New Agent Pos: corridor_12
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 7: Attempting move ['robot1', 'corridor_12', 'opening_4']
+  -> Success. New Agent Pos: opening_4
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 8: Attempting move ['robot1', 'opening_4', 'kitchen_20']
+  -> Success. New Agent Pos: kitchen_20
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 9: Attempting access ['robot1', 'sink_73', 'kitchen_20']
+  -> Success. New Agent Pos: kitchen_20
+  -> Hands: {'left_hand': 'bowl_4', 'right_hand': None}
+Step 10: Attempting place-in-one-hand ['robot1', 'left_hand', 'bowl_4', 'sink_73']
+  -> Success. New Agent Pos: kitchen_20
+  -> Hands: {'left_hand': None, 'right_hand': None}
+Step 11: Attempting done []
+  -> Success. New Agent Pos: kitchen_20
+  -> Hands: {'left_hand': None, 'right_hand': None}
+[Simulator Trace] Plan Execution Completed Successfully.
+
+

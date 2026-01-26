@@ -1,0 +1,31 @@
+{
+  "timestamp": "20260104_201718",
+  "arguments": {
+    "scene": "lindenwood",
+    "size": "small",
+    "goal": "Find a book and put it on the dining table.",
+    "recursion_limit": 50
+  },
+  "execution_stats": {
+    "search_attempts": 4,
+    "plan_attempts": 1,
+    "error": null
+  },
+  "final_plan": [
+    "(move robot1 corridor_9 opening_1)",
+    "(move robot1 opening_1 lobby_32)",
+    "(move robot1 lobby_32 opening_2)",
+    "(move robot1 opening_2 living_room_30)",
+    "(access robot1 book_13 living_room_30)",
+    "(pick-one-hand robot1 left_hand book_13)",
+    "(move robot1 living_room_30 opening_3)",
+    "(move robot1 opening_3 corridor_11)",
+    "(move robot1 corridor_11 opening_5)",
+    "(move robot1 opening_5 corridor_12)",
+    "(move robot1 corridor_12 opening_14)",
+    "(move robot1 opening_14 dining_room_18)",
+    "(access robot1 dining_table_58 dining_room_18)",
+    "(place-on-one-hand robot1 left_hand book_13 dining_table_58)",
+    "(done)"
+  ]
+}

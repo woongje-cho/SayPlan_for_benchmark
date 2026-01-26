@@ -1,0 +1,427 @@
+{
+  "spaces": [
+    {
+      "id": "bathroom_1",
+      "artifacts": [
+        {"id": "towel_rack_1", "category": "towel rack", "isOnFloorOf": "bathroom_1", "affords": ["Support"]},
+        {"id": "bathtub_2", "category": "bathtub", "isOnFloorOf": "bathroom_1", "affords": ["Containment"]},
+        {"id": "shower_3", "category": "shower", "isOnFloorOf": "bathroom_1", "affords": []},
+        {"id": "sink_4", "category": "sink", "isOnFloorOf": "bathroom_1", "affords": ["Containment"]},
+        {"id": "drawer_5", "category": "drawer", "isOnFloorOf": "bathroom_1", "affords": ["Openable", "Containment"]},
+        {"id": "storage_cabinet_6", "category": "storage cabinet", "isOnFloorOf": "bathroom_1", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "dressing_table_7", "category": "dressing table", "isOnFloorOf": "bathroom_1", "affords": ["Support"]},
+        {"id": "hair_dryer_8", "category": "hair dryer", "isOntopOf": "dressing_table_7", "affords": ["Unimanual", "Openable", "Switchable"]},
+        {"id": "mirror_9", "category": "mirror", "isOnFloorOf": "bathroom_1", "affords": []},
+        {"id": "tissue_box_10", "category": "tissue box", "isInsideOf": "storage_cabinet_6", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "shampoo_11", "category": "shampoo", "isInsideOf": "storage_cabinet_6", "affords": ["Unimanual"]},
+        {"id": "body_wash_12", "category": "body wash", "isInsideOf": "storage_cabinet_6", "affords": ["Unimanual"]},
+        {"id": "towel_13", "category": "towel", "isInsideOf": "storage_cabinet_6", "affords": ["Unimanual"]},
+        {"id": "mouthwash_14", "category": "mouthwash", "isInsideOf": "dressing_table_7", "affords": ["Unimanual"]},
+        {"id": "toothbrush_15", "category": "toothbrush", "isInsideOf": "drawer_5", "affords": ["Unimanual"]},
+        {"id": "toothpaste_16", "category": "toothpaste", "isInsideOf": "drawer_5", "affords": ["Unimanual"]},
+        {"id": "razor_17", "category": "razor", "isInsideOf": "drawer_5", "affords": ["Unimanual"]},
+        {"id": "comb_18", "category": "comb", "isInsideOf": "drawer_5", "affords": ["Unimanual"]},
+        {"id": "soap_19", "category": "soap", "isInsideOf": "drawer_5", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "bathroom_2",
+      "artifacts": [
+        {"id": "mirror_20", "category": "mirror", "isOnFloorOf": "bathroom_2", "affords": []},
+        {"id": "storage_cabinet_21", "category": "storage cabinet", "isOnFloorOf": "bathroom_2", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "sink_22", "category": "sink", "isOnFloorOf": "bathroom_2", "affords": ["Containment"]},
+        {"id": "toilet_23", "category": "toilet", "isOnFloorOf": "bathroom_2", "affords": []},
+        {"id": "toilet_paper_holder_24", "category": "toilet paper holder", "isOnFloorOf": "bathroom_2", "affords": []},
+        {"id": "tissue_box_25", "category": "tissue box", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "toothbrush_26", "category": "toothbrush", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "toothpaste_27", "category": "toothpaste", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "soap_28", "category": "soap", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "shampoo_29", "category": "shampoo", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "body_wash_30", "category": "body wash", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "towel_31", "category": "towel", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "mouthwash_32", "category": "mouthwash", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "razor_33", "category": "razor", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]},
+        {"id": "comb_34", "category": "comb", "isInsideOf": "storage_cabinet_21", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "bathroom_4",
+      "artifacts": [
+        {"id": "toilet_35", "category": "toilet", "isOnFloorOf": "bathroom_4", "affords": []},
+        {"id": "towel_rack_36", "category": "towel rack", "isOnFloorOf": "bathroom_4", "affords": ["Support"]},
+        {"id": "shower_37", "category": "shower", "isOnFloorOf": "bathroom_4", "affords": []},
+        {"id": "storage_cabinet_38", "category": "storage cabinet", "isOnFloorOf": "bathroom_4", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "tissue_box_39", "category": "tissue box", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "toothbrush_40", "category": "toothbrush", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "toothpaste_41", "category": "toothpaste", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "soap_42", "category": "soap", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "shampoo_43", "category": "shampoo", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "body_wash_44", "category": "body wash", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "towel_45", "category": "towel", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "mouthwash_46", "category": "mouthwash", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "razor_47", "category": "razor", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]},
+        {"id": "comb_48", "category": "comb", "isInsideOf": "storage_cabinet_38", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "bathroom_5",
+      "artifacts": [
+        {"id": "toilet_49", "category": "toilet", "isOnFloorOf": "bathroom_5", "affords": []},
+        {"id": "toilet_paper_holder_50", "category": "toilet paper holder", "isOnFloorOf": "bathroom_5", "affords": []},
+        {"id": "sink_51", "category": "sink", "isOnFloorOf": "bathroom_5", "affords": ["Containment"]},
+        {"id": "dressing_table_52", "category": "dressing table", "isOnFloorOf": "bathroom_5", "affords": ["Support"]},
+        {"id": "drawer_53", "category": "drawer", "isOnFloorOf": "bathroom_5", "affords": ["Openable", "Containment"]},
+        {"id": "mirror_54", "category": "mirror", "isOnFloorOf": "bathroom_5", "affords": []},
+        {"id": "tissue_box_55", "category": "tissue box", "isInsideOf": "dressing_table_52", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "shampoo_56", "category": "shampoo", "isInsideOf": "dressing_table_52", "affords": ["Unimanual"]},
+        {"id": "body_wash_57", "category": "body wash", "isInsideOf": "dressing_table_52", "affords": ["Unimanual"]},
+        {"id": "mouthwash_58", "category": "mouthwash", "isInsideOf": "dressing_table_52", "affords": ["Unimanual"]},
+        {"id": "towel_59", "category": "towel", "isInsideOf": "dressing_table_52", "affords": ["Unimanual"]},
+        {"id": "toothbrush_60", "category": "toothbrush", "isInsideOf": "drawer_53", "affords": ["Unimanual"]},
+        {"id": "toothpaste_61", "category": "toothpaste", "isInsideOf": "drawer_53", "affords": ["Unimanual"]},
+        {"id": "razor_62", "category": "razor", "isInsideOf": "drawer_53", "affords": ["Unimanual"]},
+        {"id": "comb_63", "category": "comb", "isInsideOf": "drawer_53", "affords": ["Unimanual"]},
+        {"id": "soap_64", "category": "soap", "isInsideOf": "drawer_53", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "bathroom_6",
+      "artifacts": [
+        {"id": "bathtub_65", "category": "bathtub", "isOnFloorOf": "bathroom_6", "affords": ["Containment"]},
+        {"id": "sink_66", "category": "sink", "isOnFloorOf": "bathroom_6", "affords": ["Containment"]},
+        {"id": "towel_rack_67", "category": "towel rack", "isOnFloorOf": "bathroom_6", "affords": ["Support"]},
+        {"id": "toilet_68", "category": "toilet", "isOnFloorOf": "bathroom_6", "affords": []},
+        {"id": "dressing_table_69", "category": "dressing table", "isOnFloorOf": "bathroom_6", "affords": ["Support"]},
+        {"id": "storage_cabinet_70", "category": "storage cabinet", "isOnFloorOf": "bathroom_6", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "drawer_71", "category": "drawer", "isOnFloorOf": "bathroom_6", "affords": ["Openable", "Containment"]},
+        {"id": "mirror_72", "category": "mirror", "isOnFloorOf": "bathroom_6", "affords": []},
+        {"id": "tissue_box_73", "category": "tissue box", "isInsideOf": "storage_cabinet_70", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "shampoo_74", "category": "shampoo", "isInsideOf": "storage_cabinet_70", "affords": ["Unimanual"]},
+        {"id": "body_wash_75", "category": "body wash", "isInsideOf": "storage_cabinet_70", "affords": ["Unimanual"]},
+        {"id": "towel_76", "category": "towel", "isInsideOf": "storage_cabinet_70", "affords": ["Unimanual"]},
+        {"id": "mouthwash_77", "category": "mouthwash", "isInsideOf": "storage_cabinet_70", "affords": ["Unimanual"]},
+        {"id": "toothbrush_78", "category": "toothbrush", "isInsideOf": "drawer_71", "affords": ["Unimanual"]},
+        {"id": "toothpaste_79", "category": "toothpaste", "isInsideOf": "drawer_71", "affords": ["Unimanual"]},
+        {"id": "razor_80", "category": "razor", "isInsideOf": "drawer_71", "affords": ["Unimanual"]},
+        {"id": "comb_81", "category": "comb", "isInsideOf": "drawer_71", "affords": ["Unimanual"]},
+        {"id": "soap_82", "category": "soap", "isInsideOf": "drawer_71", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "bedroom_7",
+      "artifacts": [
+        {"id": "bed_83", "category": "bed", "isOnFloorOf": "bedroom_7", "affords": ["Bimanual"]},
+        {"id": "pillow_84", "category": "pillow", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "pillow_85", "category": "pillow", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "cushion_86", "category": "cushion", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "cushion_87", "category": "cushion", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "cushion_88", "category": "cushion", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "cushion_89", "category": "cushion", "isOntopOf": "bed_83", "affords": ["Unimanual"]},
+        {"id": "nightstand_90", "category": "nightstand", "isOnFloorOf": "bedroom_7", "affords": ["Bimanual", "Support"]},
+        {"id": "nightstand_91", "category": "nightstand", "isOnFloorOf": "bedroom_7", "affords": ["Bimanual", "Support"]},
+        {"id": "nightstand_92", "category": "nightstand", "isOnFloorOf": "bedroom_7", "affords": ["Bimanual", "Support"]},
+        {"id": "lamp_93", "category": "lamp", "isOntopOf": "nightstand_90", "affords": ["Unimanual", "Switchable"]},
+        {"id": "lamp_94", "category": "lamp", "isOntopOf": "nightstand_91", "affords": ["Unimanual", "Switchable"]},
+        {"id": "lamp_95", "category": "lamp", "isOntopOf": "nightstand_92", "affords": ["Unimanual", "Switchable"]},
+        {"id": "potted_plant_96", "category": "potted plant", "isOntopOf": "nightstand_92", "affords": ["Unimanual", "Containment"]},
+        {"id": "wall_mirror_97", "category": "wall mirror", "isOnFloorOf": "bedroom_7", "affords": ["Bimanual"]},
+        {"id": "fireplace_98", "category": "fireplace", "isOnFloorOf": "bedroom_7", "affords": ["Switchable"]},
+        {"id": "chair_99", "category": "chair", "isOnFloorOf": "bedroom_7", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_100", "category": "chair", "isOnFloorOf": "bedroom_7", "affords": ["Unimanual", "Support"]}
+      ]
+    },
+    {
+      "id": "closet_8",
+      "artifacts": [
+        {"id": "wardrobe_101", "category": "wardrobe", "isOnFloorOf": "closet_8", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "storage_cabinet_102", "category": "storage cabinet", "isOnFloorOf": "closet_8", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "drawer_103", "category": "drawer", "isOnFloorOf": "closet_8", "affords": ["Openable", "Containment"]},
+        {"id": "shirt_104", "category": "shirt", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "pants_105", "category": "pants", "isInsideOf": "wardrobe_101", "affords": ["Unimanual", "Containment"]},
+        {"id": "dress_106", "category": "dress", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "jacket_107", "category": "jacket", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "coat_108", "category": "coat", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "sweater_109", "category": "sweater", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual"]},
+        {"id": "t_shirt_110", "category": "t_shirt", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual"]},
+        {"id": "jeans_111", "category": "jeans", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual"]},
+        {"id": "skirt_112", "category": "skirt", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "blouse_113", "category": "blouse", "isInsideOf": "wardrobe_101", "affords": ["Unimanual"]},
+        {"id": "socks_114", "category": "socks", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "underwear_115", "category": "underwear", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "tie_116", "category": "tie", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "belt_117", "category": "belt", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "scarf_118", "category": "scarf", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "hat_119", "category": "hat", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "gloves_120", "category": "gloves", "isInsideOf": "drawer_103", "affords": ["Unimanual"]},
+        {"id": "pajamas_121", "category": "pajamas", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual"]},
+        {"id": "sweatpants_122", "category": "sweatpants", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual", "Containment"]},
+        {"id": "hoodie_123", "category": "hoodie", "isInsideOf": "storage_cabinet_102", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "corridor_11",
+      "artifacts": [
+        {"id": "wall_painting_124", "category": "wall painting", "isOnFloorOf": "corridor_11", "affords": ["Bimanual"]}
+      ]
+    },
+    {
+      "id": "dining_room_18",
+      "artifacts": [
+        {"id": "chair_125", "category": "chair", "isOnFloorOf": "dining_room_18", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_126", "category": "chair", "isOnFloorOf": "dining_room_18", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_127", "category": "chair", "isOnFloorOf": "dining_room_18", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_128", "category": "chair", "isOnFloorOf": "dining_room_18", "affords": ["Unimanual", "Support"]},
+        {"id": "dining_table_129", "category": "dining table", "isOnFloorOf": "dining_room_18", "affords": ["Bimanual", "Support"]}
+      ]
+    },
+    {
+      "id": "dining_room_19",
+      "artifacts": [
+        {"id": "dining_table_130", "category": "dining table", "isOnFloorOf": "dining_room_19", "affords": ["Bimanual", "Support"]},
+        {"id": "chair_131", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_132", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_133", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_134", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_135", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "chair_136", "category": "chair", "isOnFloorOf": "dining_room_19", "affords": ["Unimanual", "Support"]},
+        {"id": "wall_painting_137", "category": "wall painting", "isOnFloorOf": "dining_room_19", "affords": ["Bimanual"]},
+        {"id": "wall_painting_138", "category": "wall painting", "isOnFloorOf": "dining_room_19", "affords": ["Bimanual"]},
+        {"id": "wall_mirror_139", "category": "wall mirror", "isOnFloorOf": "dining_room_19", "affords": ["Bimanual"]},
+        {"id": "kettle_140", "category": "kettle", "isOntopOf": "dining_table_130", "affords": ["Unimanual", "Switchable"]},
+        {"id": "side_table_141", "category": "side table", "isOnFloorOf": "dining_room_19", "affords": ["Bimanual", "Support"]},
+        {"id": "model_142", "category": "model", "isOntopOf": "side_table_141", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "exercise_room_24",
+      "artifacts": [
+        {"id": "treadmill_143", "category": "treadmill", "isOnFloorOf": "exercise_room_24", "affords": ["Unimanual", "Switchable"]},
+        {"id": "stand_mirror_144", "category": "stand mirror", "isOnFloorOf": "exercise_room_24", "affords": ["Bimanual"]}
+      ]
+    },
+    {
+      "id": "home_office_25",
+      "artifacts": [
+        {"id": "wall_clock_145", "category": "wall clock", "isOnFloorOf": "home_office_25", "affords": ["Unimanual"]},
+        {"id": "bookshelf_146", "category": "bookshelf", "isOnFloorOf": "home_office_25", "affords": ["Support"]},
+        {"id": "storage_cabinet_147", "category": "storage cabinet", "isOnFloorOf": "home_office_25", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "shelf_148", "category": "shelf", "isOnFloorOf": "home_office_25", "affords": ["Support"]},
+        {"id": "desk_149", "category": "desk", "isOnFloorOf": "home_office_25", "affords": ["Support"]},
+        {"id": "computer_150", "category": "computer", "isOntopOf": "desk_149", "affords": ["Unimanual"]},
+        {"id": "pen_151", "category": "pen", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "pencil_152", "category": "pencil", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "marker_153", "category": "marker", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "stapler_154", "category": "stapler", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "paper_clip_155", "category": "paper_clip", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "paper_156", "category": "paper", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "notebook_157", "category": "notebook", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual", "Openable"]},
+        {"id": "folder_158", "category": "folder", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "binder_159", "category": "binder", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]},
+        {"id": "calculator_160", "category": "calculator", "isInsideOf": "storage_cabinet_147", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "home_office_26",
+      "artifacts": [
+        {"id": "desk_161", "category": "desk", "isOnFloorOf": "home_office_26", "affords": ["Support"]},
+        {"id": "drawer_162", "category": "drawer", "isOnFloorOf": "home_office_26", "affords": ["Openable", "Containment"]},
+        {"id": "trash_can_163", "category": "trash can", "isOnFloorOf": "home_office_26", "affords": ["Unimanual", "Containment"]},
+        {"id": "pen_164", "category": "pen", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "pencil_165", "category": "pencil", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "marker_166", "category": "marker", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "stapler_167", "category": "stapler", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "paper_clip_168", "category": "paper_clip", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "paper_169", "category": "paper", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "notebook_170", "category": "notebook", "isInsideOf": "drawer_162", "affords": ["Unimanual", "Openable"]},
+        {"id": "folder_171", "category": "folder", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "binder_172", "category": "binder", "isInsideOf": "drawer_162", "affords": ["Unimanual"]},
+        {"id": "calculator_173", "category": "calculator", "isInsideOf": "drawer_162", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "kitchen_27",
+      "artifacts": [
+        {"id": "island_desk_174", "category": "island desk", "isOnFloorOf": "kitchen_27", "affords": ["Support"]},
+        {"id": "storage_cabinet_175", "category": "storage cabinet", "isOnFloorOf": "kitchen_27", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "cupboard_176", "category": "cupboard", "isOnFloorOf": "kitchen_27", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "sink_177", "category": "sink", "isOnFloorOf": "kitchen_27", "affords": ["Containment"]},
+        {"id": "refrigerator_178", "category": "refrigerator", "isOnFloorOf": "kitchen_27", "affords": ["Openable", "Containment"]},
+        {"id": "chair_179", "category": "chair", "isOnFloorOf": "kitchen_27", "affords": ["Unimanual", "Support"]},
+        {"id": "desk_180", "category": "desk", "isOnFloorOf": "kitchen_27", "affords": ["Support"]},
+        {"id": "oven_181", "category": "oven", "isOnFloorOf": "kitchen_27", "affords": ["Openable", "Switchable", "Containment"]},
+        {"id": "electric_kettle_182", "category": "electric kettle", "isOntopOf": "desk_180", "affords": ["Unimanual", "Switchable"]},
+        {"id": "kettle_183", "category": "kettle", "isOntopOf": "desk_180", "affords": ["Unimanual", "Switchable"]},
+        {"id": "flower_vase_184", "category": "flower vase", "isOntopOf": "desk_180", "affords": ["Unimanual", "Containment"]},
+        {"id": "coffee_maker_185", "category": "coffee maker", "isOntopOf": "desk_180", "affords": ["Unimanual"]},
+        {"id": "milk_186", "category": "milk", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "cheese_187", "category": "cheese", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "eggs_188", "category": "eggs", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "chicken_189", "category": "chicken", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "fish_190", "category": "fish", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "lettuce_191", "category": "lettuce", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "tomato_192", "category": "tomato", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "yogurt_193", "category": "yogurt", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "butter_194", "category": "butter", "isInsideOf": "refrigerator_178", "affords": ["Unimanual"]},
+        {"id": "rice_195", "category": "rice", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "pasta_196", "category": "pasta", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "flour_197", "category": "flour", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "sugar_198", "category": "sugar", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "coffee_199", "category": "coffee", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "tea_200", "category": "tea", "isInsideOf": "cupboard_176", "affords": ["Unimanual"]},
+        {"id": "pot_201", "category": "pot", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual", "Containment"]},
+        {"id": "pan_202", "category": "pan", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual", "Containment"]},
+        {"id": "saucepan_203", "category": "saucepan", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual", "Containment"]},
+        {"id": "cutting_board_204", "category": "cutting board", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual"]},
+        {"id": "knife_205", "category": "knife", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual"]},
+        {"id": "spatula_206", "category": "spatula", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual"]},
+        {"id": "ladle_207", "category": "ladle", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual"]},
+        {"id": "whisk_208", "category": "whisk", "isInsideOf": "storage_cabinet_175", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "kitchen_28",
+      "artifacts": [
+        {"id": "oven_209", "category": "oven", "isOnFloorOf": "kitchen_28", "affords": ["Openable", "Switchable", "Containment"]},
+        {"id": "oven_210", "category": "oven", "isOnFloorOf": "kitchen_28", "affords": ["Openable", "Switchable", "Containment"]},
+        {"id": "shelf_211", "category": "shelf", "isOnFloorOf": "kitchen_28", "affords": ["Support"]},
+        {"id": "cupboard_212", "category": "cupboard", "isOnFloorOf": "kitchen_28", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "storage_cabinet_213", "category": "storage cabinet", "isOnFloorOf": "kitchen_28", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "sink_214", "category": "sink", "isOnFloorOf": "kitchen_28", "affords": ["Containment"]},
+        {"id": "cereal_215", "category": "cereal", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "oats_216", "category": "oats", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "canned_tomatoes_217", "category": "canned tomatoes", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "chickpeas_218", "category": "chickpeas", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "peanut_butter_219", "category": "peanut butter", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "jam_220", "category": "jam", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "soy_sauce_221", "category": "soy sauce", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "baking_powder_222", "category": "baking powder", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "baking_soda_223", "category": "baking soda", "isInsideOf": "cupboard_212", "affords": ["Unimanual"]},
+        {"id": "olive_oil_224", "category": "olive oil", "isOntopOf": "shelf_211", "affords": ["Unimanual"]},
+        {"id": "vinegar_225", "category": "vinegar", "isOntopOf": "shelf_211", "affords": ["Unimanual"]},
+        {"id": "mixing_bowl_226", "category": "mixing bowl", "isInsideOf": "storage_cabinet_213", "affords": ["Unimanual"]},
+        {"id": "colander_227", "category": "colander", "isInsideOf": "storage_cabinet_213", "affords": ["Unimanual"]},
+        {"id": "tongs_228", "category": "tongs", "isInsideOf": "storage_cabinet_213", "affords": ["Unimanual"]},
+        {"id": "measuring_spoons_229", "category": "measuring spoons", "isInsideOf": "storage_cabinet_213", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "kitchen_29",
+      "artifacts": [
+        {"id": "wall_painting_230", "category": "wall painting", "isOnFloorOf": "kitchen_29", "affords": ["Bimanual"]},
+        {"id": "sink_231", "category": "sink", "isOnFloorOf": "kitchen_29", "affords": ["Containment"]},
+        {"id": "storage_cabinet_232", "category": "storage cabinet", "isOnFloorOf": "kitchen_29", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "drawer_233", "category": "drawer", "isOnFloorOf": "kitchen_29", "affords": ["Openable", "Containment"]},
+        {"id": "cupboard_234", "category": "cupboard", "isOnFloorOf": "kitchen_29", "affords": ["Openable", "Containment", "Support"]}
+      ]
+    },
+    {
+      "id": "living_room_30",
+      "artifacts": [
+        {"id": "shelf_235", "category": "shelf", "isOnFloorOf": "living_room_30", "affords": ["Support"]},
+        {"id": "shelf_236", "category": "shelf", "isOnFloorOf": "living_room_30", "affords": ["Support"]},
+        {"id": "fireplace_237", "category": "fireplace", "isOnFloorOf": "living_room_30", "affords": ["Switchable"]},
+        {"id": "flower_vase_238", "category": "flower vase", "isOntopOf": "fireplace_237", "affords": ["Unimanual", "Containment"]},
+        {"id": "jar_239", "category": "jar", "isOnFloorOf": "living_room_30", "affords": ["Unimanual"]},
+        {"id": "wall_painting_240", "category": "wall painting", "isOnFloorOf": "living_room_30", "affords": ["Bimanual"]},
+        {"id": "wall_mirror_241", "category": "wall mirror", "isOnFloorOf": "living_room_30", "affords": ["Bimanual"]},
+        {"id": "stand_lamp_242", "category": "stand lamp", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Switchable"]},
+        {"id": "floor_lamp_243", "category": "floor lamp", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Switchable"]},
+        {"id": "floor_lamp_244", "category": "floor lamp", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Switchable"]},
+        {"id": "book_245", "category": "book", "isOntopOf": "shelf_235", "affords": ["Unimanual", "Openable"]},
+        {"id": "book_246", "category": "book", "isOntopOf": "shelf_235", "affords": ["Unimanual", "Openable"]},
+        {"id": "book_247", "category": "book", "isOntopOf": "shelf_235", "affords": ["Unimanual", "Openable"]},
+        {"id": "book_248", "category": "book", "isOntopOf": "shelf_235", "affords": ["Unimanual", "Openable"]},
+        {"id": "book_249", "category": "book", "isOntopOf": "shelf_235", "affords": ["Unimanual", "Openable"]},
+        {"id": "sofa_250", "category": "sofa", "isOnFloorOf": "living_room_30", "affords": ["Bimanual", "Support"]},
+        {"id": "cushion_251", "category": "cushion", "isOntopOf": "sofa_250", "affords": ["Unimanual"]},
+        {"id": "cushion_252", "category": "cushion", "isOntopOf": "sofa_250", "affords": ["Unimanual"]},
+        {"id": "cushion_253", "category": "cushion", "isOntopOf": "sofa_250", "affords": ["Unimanual"]},
+        {"id": "armchair_254", "category": "armchair", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Support"]},
+        {"id": "armchair_255", "category": "armchair", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Support"]},
+        {"id": "armchair_256", "category": "armchair", "isOnFloorOf": "living_room_30", "affords": ["Unimanual", "Support"]},
+        {"id": "side_table_257", "category": "side table", "isOnFloorOf": "living_room_30", "affords": ["Bimanual", "Support"]},
+        {"id": "potted_plant_258", "category": "potted plant", "isOntopOf": "side_table_257", "affords": ["Unimanual", "Containment"]},
+        {"id": "book_259", "category": "book", "isOntopOf": "side_table_257", "affords": ["Unimanual", "Openable"]}
+      ]
+    },
+    {
+      "id": "living_room_31",
+      "artifacts": [
+        {"id": "shelf_cabinet_260", "category": "shelf cabinet", "isOnFloorOf": "living_room_31", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "table_clock_261", "category": "table clock", "isOntopOf": "shelf_cabinet_260", "affords": ["Bimanual", "Support"]},
+        {"id": "flower_vase_262", "category": "flower vase", "isOntopOf": "shelf_cabinet_260", "affords": ["Unimanual", "Containment"]},
+        {"id": "flower_vase_263", "category": "flower vase", "isOntopOf": "shelf_cabinet_260", "affords": ["Unimanual", "Containment"]},
+        {"id": "sofa_264", "category": "sofa", "isOnFloorOf": "living_room_31", "affords": ["Bimanual", "Support"]},
+        {"id": "sofa_265", "category": "sofa", "isOnFloorOf": "living_room_31", "affords": ["Bimanual", "Support"]},
+        {"id": "sofa_266", "category": "sofa", "isOnFloorOf": "living_room_31", "affords": ["Bimanual", "Support"]},
+        {"id": "fireplace_267", "category": "fireplace", "isOnFloorOf": "living_room_31", "affords": ["Switchable"]},
+        {"id": "desk_268", "category": "desk", "isOnFloorOf": "living_room_31", "affords": ["Support"]},
+        {"id": "book_269", "category": "book", "isOntopOf": "desk_268", "affords": ["Unimanual", "Openable"]},
+        {"id": "shelf_270", "category": "shelf", "isOnFloorOf": "living_room_31", "affords": ["Support"]},
+        {"id": "shelf_271", "category": "shelf", "isOnFloorOf": "living_room_31", "affords": ["Support"]}
+      ]
+    },
+    {
+      "id": "lobby_32",
+      "artifacts": [
+        {"id": "chair_272", "category": "chair", "isOnFloorOf": "lobby_32", "affords": ["Unimanual", "Support"]},
+        {"id": "side_table_273", "category": "side table", "isOnFloorOf": "lobby_32", "affords": ["Bimanual", "Support"]},
+        {"id": "flower_vase_274", "category": "flower vase", "isOntopOf": "side_table_273", "affords": ["Unimanual", "Containment"]}
+      ]
+    },
+    {
+      "id": "storage_room_35",
+      "artifacts": [
+        {"id": "shelf_275", "category": "shelf", "isOnFloorOf": "storage_room_35", "affords": ["Support"]},
+        {"id": "box_276", "category": "box", "isOntopOf": "shelf_275", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "toolbox_277", "category": "toolbox", "isOntopOf": "shelf_275", "affords": ["Unimanual", "Containment", "Openable"]},
+        {"id": "lightbulb_278", "category": "lightbulb", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "battery_279", "category": "battery", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "cable_280", "category": "cable", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "tape_281", "category": "tape", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "rope_282", "category": "rope", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "gloves_283", "category": "gloves", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "mask_284", "category": "mask", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "safety_helmet_285", "category": "safety_helmet", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "paint_286", "category": "paint", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "brush_287", "category": "brush", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "cleaning_supplies_288", "category": "cleaning_supplies", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "extension_cord_289", "category": "extension_cord", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "screwdriver_290", "category": "screwdriver", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "hammer_291", "category": "hammer", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "wrench_292", "category": "wrench", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "pliers_293", "category": "pliers", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "duct_tape_294", "category": "duct_tape", "isOntopOf": "shelf_275", "affords": ["Unimanual"]},
+        {"id": "zip_tie_295", "category": "zip_tie", "isOntopOf": "shelf_275", "affords": ["Unimanual"]}
+      ]
+    },
+    {
+      "id": "utility_room_36",
+      "artifacts": [
+        {"id": "washing_machine_296", "category": "washing machine", "isOnFloorOf": "utility_room_36", "affords": ["Switchable"]},
+        {"id": "washing_machine_297", "category": "washing machine", "isOnFloorOf": "utility_room_36", "affords": ["Switchable"]},
+        {"id": "sink_298", "category": "sink", "isOnFloorOf": "utility_room_36", "affords": ["Containment"]},
+        {"id": "island_desk_299", "category": "island desk", "isOnFloorOf": "utility_room_36", "affords": ["Support"]},
+        {"id": "storage_cabinet_300", "category": "storage cabinet", "isOnFloorOf": "utility_room_36", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "cupboard_301", "category": "cupboard", "isOnFloorOf": "utility_room_36", "affords": ["Openable", "Containment", "Support"]},
+        {"id": "laundry_detergent_302", "category": "laundry detergent", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "fabric_softener_303", "category": "fabric softener", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "bleach_304", "category": "bleach", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "stain_remover_305", "category": "stain remover", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "dryer_sheets_306", "category": "dryer sheets", "isInsideOf": "cupboard_301", "affords": ["Unimanual", "Switchable"]},
+        {"id": "laundry_pods_307", "category": "laundry pods", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "ironing_spray_308", "category": "ironing spray", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "cleaning_wipes_309", "category": "cleaning wipes", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "paper_towel_rolls_310", "category": "paper towel rolls", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "garbage_bags_311", "category": "garbage bags", "isInsideOf": "cupboard_301", "affords": ["Unimanual"]},
+        {"id": "vacuum_filter_312", "category": "vacuum filter", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]},
+        {"id": "mop_313", "category": "mop", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]},
+        {"id": "broom_314", "category": "broom", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]},
+        {"id": "dustpan_315", "category": "dustpan", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual", "Containment"]},
+        {"id": "bucket_316", "category": "bucket", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]},
+        {"id": "sponge_317", "category": "sponge", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]},
+        {"id": "scrub_brush_318", "category": "scrub brush", "isInsideOf": "storage_cabinet_300", "affords": ["Unimanual"]}
+      ]
+    }
+  ]
+}

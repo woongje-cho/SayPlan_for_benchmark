@@ -1,0 +1,417 @@
+{
+  "name": "lindenwood",
+  "rooms": {
+    "bathroom_1": {
+      "items": {},
+      "neighbor": [
+        "bedroom_7",
+        "closet_8"
+      ]
+    },
+    "bathroom_2": {
+      "items": {},
+      "neighbor": [
+        "corridor_9"
+      ]
+    },
+    "bathroom_3": {
+      "items": {},
+      "neighbor": [
+        "corridor_10"
+      ]
+    },
+    "bathroom_4": {
+      "items": {},
+      "neighbor": [
+        "empty_room_23"
+      ]
+    },
+    "bathroom_5": {
+      "items": {},
+      "neighbor": [
+        "empty_room_21"
+      ]
+    },
+    "bathroom_6": {
+      "items": {},
+      "neighbor": [
+        "corridor_16"
+      ]
+    },
+    "bedroom_7": {
+      "items": {},
+      "neighbor": [
+        "bathroom_1",
+        "corridor_9"
+      ]
+    },
+    "closet_8": {
+      "items": {},
+      "neighbor": [
+        "bathroom_1"
+      ]
+    },
+    "corridor_10": {
+      "items": {},
+      "neighbor": [
+        "corridor_13",
+        "bathroom_3",
+        "kitchen_28"
+      ]
+    },
+    "corridor_11": {
+      "items": {},
+      "neighbor": [
+        "corridor_12",
+        "kitchen_28",
+        "living_room_30",
+        "living_room_31"
+      ]
+    },
+    "corridor_12": {
+      "items": {},
+      "neighbor": [
+        "corridor_11",
+        "kitchen_27",
+        "dining_room_18"
+      ]
+    },
+    "corridor_13": {
+      "items": {},
+      "neighbor": [
+        "corridor_10",
+        "corridor_14",
+        "utility_room_36",
+        "staircase_34"
+      ]
+    },
+    "corridor_14": {
+      "items": {},
+      "neighbor": [
+        "corridor_13",
+        "storage_room_35",
+        "kitchen_27"
+      ]
+    },
+    "corridor_15": {
+      "items": {},
+      "neighbor": [
+        "corridor_17",
+        "corridor_16",
+        "empty_room_22",
+        "exercise_room_24"
+      ]
+    },
+    "corridor_16": {
+      "items": {},
+      "neighbor": [
+        "kitchen_29",
+        "corridor_15",
+        "bathroom_6",
+        "empty_room_23",
+        "staircase_34"
+      ]
+    },
+    "corridor_17": {
+      "items": {},
+      "neighbor": [
+        "corridor_15",
+        "home_office_26",
+        "staircase_33",
+        "empty_room_21"
+      ]
+    },
+    "corridor_9": {
+      "items": {},
+      "neighbor": [
+        "lobby_32",
+        "home_office_25",
+        "bedroom_7",
+        "bathroom_2"
+      ]
+    },
+    "dining_room_18": {
+      "items": {},
+      "neighbor": [
+        "corridor_12",
+        "kitchen_27"
+      ]
+    },
+    "dining_room_19": {
+      "items": {},
+      "neighbor": [
+        "lobby_32",
+        "kitchen_28"
+      ]
+    },
+    "empty_room_20": {
+      "items": {},
+      "neighbor": [
+        "empty_room_21"
+      ]
+    },
+    "empty_room_21": {
+      "items": {},
+      "neighbor": [
+        "corridor_17",
+        "empty_room_20",
+        "bathroom_5"
+      ]
+    },
+    "empty_room_22": {
+      "items": {},
+      "neighbor": [
+        "corridor_15"
+      ]
+    },
+    "empty_room_23": {
+      "items": {},
+      "neighbor": [
+        "corridor_16",
+        "bathroom_4"
+      ]
+    },
+    "exercise_room_24": {
+      "items": {},
+      "neighbor": [
+        "corridor_15"
+      ]
+    },
+    "home_office_25": {
+      "items": {},
+      "neighbor": [
+        "corridor_9"
+      ]
+    },
+    "home_office_26": {
+      "items": {},
+      "neighbor": [
+        "corridor_17"
+      ]
+    },
+    "kitchen_27": {
+      "items": {},
+      "neighbor": [
+        "corridor_14",
+        "corridor_12",
+        "utility_room_36",
+        "dining_room_18"
+      ]
+    },
+    "kitchen_28": {
+      "items": {},
+      "neighbor": [
+        "corridor_10",
+        "corridor_11",
+        "dining_room_19"
+      ]
+    },
+    "kitchen_29": {
+      "items": {},
+      "neighbor": [
+        "corridor_16"
+      ]
+    },
+    "living_room_30": {
+      "items": {
+        "book_13": {
+          "accessible": true,
+          "affordance": [
+            "open",
+            "close",
+            "read",
+            "borrow",
+            "lend"
+          ],
+          "id": 13,
+          "state": "free"
+        },
+        "bottle_15": {
+          "accessible": true,
+          "affordance": [
+            "grab",
+            "open",
+            "hold",
+            "drink from"
+          ],
+          "id": 15,
+          "state": "free"
+        },
+        "chair_33": {
+          "accessible": true,
+          "affordance": [
+            "sit on",
+            "step on",
+            "clean",
+            "break",
+            "move"
+          ],
+          "id": 33,
+          "state": "free"
+        },
+        "chair_34": {
+          "accessible": true,
+          "affordance": [
+            "sit on",
+            "step on",
+            "clean",
+            "break",
+            "move"
+          ],
+          "id": 34,
+          "state": "free"
+        },
+        "couch_36": {
+          "accessible": true,
+          "affordance": [
+            "sit on",
+            "lay on",
+            "step on",
+            "tidy",
+            "clean",
+            "move"
+          ],
+          "id": 36,
+          "state": "free"
+        },
+        "couch_37": {
+          "accessible": true,
+          "affordance": [
+            "sit on",
+            "lay on",
+            "step on",
+            "tidy",
+            "clean",
+            "move"
+          ],
+          "id": 37,
+          "state": "free"
+        },
+        "couch_38": {
+          "accessible": true,
+          "affordance": [
+            "sit on",
+            "lay on",
+            "step on",
+            "tidy",
+            "clean",
+            "move"
+          ],
+          "id": 38,
+          "state": "free"
+        },
+        "potted plant_40": {
+          "accessible": true,
+          "affordance": [
+            "water",
+            "pick up",
+            "move"
+          ],
+          "id": 40,
+          "state": "free"
+        },
+        "potted plant_51": {
+          "accessible": true,
+          "affordance": [
+            "water",
+            "pick up",
+            "move"
+          ],
+          "id": 51,
+          "state": "free"
+        },
+        "potted plant_52": {
+          "accessible": true,
+          "affordance": [
+            "water",
+            "pick up",
+            "move"
+          ],
+          "id": 52,
+          "state": "free"
+        },
+        "potted plant_54": {
+          "accessible": true,
+          "affordance": [
+            "water",
+            "pick up",
+            "move"
+          ],
+          "id": 54,
+          "state": "free"
+        },
+        "potted plant_55": {
+          "accessible": true,
+          "affordance": [
+            "water",
+            "pick up",
+            "move"
+          ],
+          "id": 55,
+          "state": "free"
+        },
+        "vase_17": {
+          "accessible": true,
+          "affordance": [
+            "fill",
+            "pick up",
+            "break",
+            "clean"
+          ],
+          "id": 17,
+          "state": "free"
+        }
+      },
+      "neighbor": [
+        "lobby_32",
+        "corridor_11"
+      ]
+    },
+    "living_room_31": {
+      "items": {},
+      "neighbor": [
+        "corridor_11"
+      ]
+    },
+    "lobby_32": {
+      "items": {},
+      "neighbor": [
+        "staircase_33",
+        "corridor_9",
+        "living_room_30",
+        "dining_room_19"
+      ]
+    },
+    "staircase_33": {
+      "items": {},
+      "neighbor": [
+        "lobby_32",
+        "corridor_17"
+      ]
+    },
+    "staircase_34": {
+      "items": {},
+      "neighbor": [
+        "corridor_13",
+        "corridor_16"
+      ]
+    },
+    "storage_room_35": {
+      "items": {},
+      "neighbor": [
+        "corridor_14"
+      ]
+    },
+    "utility_room_36": {
+      "items": {},
+      "neighbor": [
+        "corridor_13",
+        "kitchen_27"
+      ]
+    }
+  },
+  "agent": {
+    "position": "lobby_32",
+    "state": "hand-free"
+  }
+}
